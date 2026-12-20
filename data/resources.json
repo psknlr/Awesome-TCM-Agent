@@ -1,0 +1,1713 @@
+[
+  {
+    "id": "tcmscience",
+    "group": "research",
+    "name": "TCMScience",
+    "access": "source",
+    "repository": "https://github.com/psknlr/TCMScience",
+    "links": {
+      "preprint": "https://arxiv.org/abs/2610.24601",
+      "org": "https://github.com/IMPF-AI-Institute/TCMScience"
+    },
+    "license": "MIT + NC",
+    "zh": [
+      "从中医药文献和研究数据中提出可检验的假设，追溯证据来源，核查研究结论是否超出证据支持的范围。",
+      "PSH 与 BioScience 两个 Harness 采用 MIT。Studio、网站及 Arena 的适用部分限非商业使用。"
+    ],
+    "en": [
+      "A scientific knowledge discovery agent for traditional Chinese medicine. It proposes testable hypotheses, tracks sources and checks whether the evidence supports each claim.",
+      "Both harnesses use MIT. Covered Studio, website and Arena materials are noncommercial."
+    ],
+    "checked": "2026-12-19",
+    "evidence": [
+      {
+        "role": "readme",
+        "url": "https://github.com/psknlr/TCMScience/blob/main/README.md",
+        "blob_sha": "dc54ff99a9e388442fcda9bd795ef06718aaf34a"
+      },
+      {
+        "role": "file",
+        "url": "https://github.com/psknlr/TCMScience/blob/main/BioScience-Harness/examples/run_skills.py",
+        "blob_sha": "db34ce83270e896107915a91441007bd90102de5"
+      },
+      {
+        "role": "file",
+        "url": "https://github.com/psknlr/TCMScience/blob/main/docs/release-qualification-2026-10.md",
+        "blob_sha": "8cd748e4dd309b75ca3d450f5f32375e54ea1de8"
+      },
+      {
+        "role": "license",
+        "url": "https://github.com/psknlr/TCMScience/blob/main/LICENSE.md",
+        "blob_sha": "d743f0d0cd2b5786df71c832807a385485eb8c3d"
+      },
+      {
+        "role": "license",
+        "url": "https://github.com/psknlr/TCMScience/blob/main/PSH-Harness/LICENSE",
+        "blob_sha": "f6f78909208adeacc89c96ee745ad046e72c03d9"
+      },
+      {
+        "role": "license",
+        "url": "https://github.com/psknlr/TCMScience/blob/main/BioScience-Harness/LICENSE",
+        "blob_sha": "f2f5be404994a32fa46b4186a3c8d330f7a2cf61"
+      },
+      {
+        "role": "companion",
+        "url": "https://github.com/IMPF-AI-Institute/TCMScience/blob/main/README.md",
+        "blob_sha": "c3bfddb406456c51f2c2873177771ea90620de2b"
+      }
+    ],
+    "name_zh": "中医药科学知识发现智能体（TCMScience）"
+  },
+  {
+    "id": "mingtang",
+    "group": "research",
+    "name": "MingTang-Researcher · MingTang-DRBench",
+    "access": "archive",
+    "repository": "https://github.com/KunCheng666/MingTang-Researcher",
+    "links": {
+      "data": "https://data.mendeley.com/datasets/k8nt522mch/1",
+      "doi": "https://doi.org/10.17632/k8nt522mch.1"
+    },
+    "license": null,
+    "zh": [
+      "将针灸综述拆成子问题，检索证据并核对论断，自适应决定何时停止。50 个问题配有 1,316 条评分细则。",
+      "盲评覆盖其中 15 题。存档标注 CC BY 4.0，原文 PDF 未随附。"
+    ],
+    "en": [
+      "Plans subquestions, checks claims and decides when to stop searching. The acupuncture benchmark has 50 questions and 1,316 rubric items.",
+      "Blinded review covered 15 questions. The archive lists CC BY 4.0 and excludes source PDFs."
+    ],
+    "checked": "2026-12-19",
+    "evidence": [
+      {
+        "role": "readme",
+        "url": "https://github.com/KunCheng666/MingTang-Researcher/blob/main/README.md",
+        "blob_sha": "2ca1a24af3d42942e5c10715609f8290dc841345"
+      }
+    ]
+  },
+  {
+    "id": "screening",
+    "group": "research",
+    "name": "Multiagent-Screening",
+    "access": "partial",
+    "repository": "https://github.com/tcmchen7410-bot/Multiagent-Screening",
+    "links": {},
+    "license": null,
+    "zh": [
+      "以多角色分工筛选针灸随机对照试验题录，适合比较各角色的纳排判断。",
+      "项目说明列出 300 条预试题录，未确认全量数据。"
+    ],
+    "en": [
+      "Combines multiple screening decisions for acupuncture trial citations.",
+      "The authors describe a 300-citation pilot release."
+    ],
+    "checked": "2026-12-19",
+    "evidence": [
+      {
+        "role": "readme",
+        "url": "https://github.com/tcmchen7410-bot/Multiagent-Screening/blob/main/README.md",
+        "blob_sha": "a34a6a3dae01157b3f3ea484a4fe766130af4456"
+      },
+      {
+        "role": "file",
+        "url": "https://github.com/tcmchen7410-bot/Multiagent-Screening/blob/main/agent/agent.py",
+        "blob_sha": "351d65ee8c0b4d50c6cf1cd3dd170e20f9836e92"
+      }
+    ]
+  },
+  {
+    "id": "tcm-cli",
+    "group": "research",
+    "name": "tcm-cli",
+    "access": "source",
+    "repository": "https://github.com/tigerneil/tcm-cli",
+    "links": {},
+    "license": "MIT",
+    "zh": [
+      "命令行代理选择文献、本草与方剂工具，适合跟踪一次查询如何拆分为多步调用。",
+      "模型密钥和外部数据库可用性需另查。"
+    ],
+    "en": [
+      "A CLI plans calls to literature, herb and formula tools. Inspect how one query becomes a sequence of operations.",
+      "Model credentials and database access are separate dependencies."
+    ],
+    "checked": "2026-12-19",
+    "evidence": [
+      {
+        "role": "readme",
+        "url": "https://github.com/tigerneil/tcm-cli/blob/main/README.md",
+        "blob_sha": "94fb6709b8178a652716c617ce414a14925394f2"
+      },
+      {
+        "role": "file",
+        "url": "https://github.com/tigerneil/tcm-cli/blob/main/src/tcm/cli.py",
+        "blob_sha": "b90ed2cd63625c9888ba763650d694281243ed05"
+      },
+      {
+        "role": "license",
+        "url": "https://github.com/tigerneil/tcm-cli/blob/main/LICENSE",
+        "blob_sha": "44ab907bc05e822bc62da5efe3b3f9b10dbc6887"
+      }
+    ]
+  },
+  {
+    "id": "tcmdata",
+    "group": "research",
+    "name": "TCMDATA",
+    "access": "source",
+    "repository": "https://github.com/YuLab-SMU/TCMDATA",
+    "links": {},
+    "license": "Artistic-2.0",
+    "zh": [
+      "在 R 中用 tcm_agent() 路由任务，或用 tcm_chat() 连续追问分析结果。",
+      "区分包内计算与模型生成的解释。"
+    ],
+    "en": [
+      "Routes R tasks through tcm_agent() and supports follow-up discussion via tcm_chat().",
+      "Distinguish computed outputs from model interpretations."
+    ],
+    "checked": "2026-12-19",
+    "evidence": [
+      {
+        "role": "readme",
+        "url": "https://github.com/YuLab-SMU/TCMDATA/blob/master/README.md",
+        "blob_sha": "0e1840968dedb5913b472346e80a81110e60a24a"
+      },
+      {
+        "role": "file",
+        "url": "https://github.com/YuLab-SMU/TCMDATA/blob/master/R/ai_task_agent.R",
+        "blob_sha": "e4ae7e55a637b6f5efdcc5769af44514c0e13eb6"
+      },
+      {
+        "role": "license",
+        "url": "https://github.com/YuLab-SMU/TCMDATA/blob/master/DESCRIPTION",
+        "blob_sha": "9cd102d1c60d54cdf56f6a0269f977c429e3af9a"
+      }
+    ]
+  },
+  {
+    "id": "aitcm",
+    "group": "research",
+    "name": "AITCM/TCM-Agent",
+    "access": "docs",
+    "repository": "https://github.com/AITCM/TCM-Agent",
+    "links": {
+      "paper": "https://doi.org/10.1016/j.jpha.2026.101581"
+    },
+    "license": null,
+    "zh": [
+      "论文介绍中药成分查询、靶点关联及网络药理学多角色分析。",
+      "复现需另行获取完整实现。"
+    ],
+    "en": [
+      "The paper describes multi-agent analysis of herbal constituents and target associations.",
+      "The project repository explicitly retains documentation only."
+    ],
+    "checked": "2026-12-19",
+    "evidence": [
+      {
+        "role": "readme",
+        "url": "https://github.com/AITCM/TCM-Agent/blob/main/README.md",
+        "blob_sha": "4c08fd21a9ad7796da51e0a8767c3d2ca99f66ba"
+      }
+    ]
+  },
+  {
+    "id": "herbagent",
+    "group": "research",
+    "name": "HerbAgent",
+    "access": "source",
+    "repository": "https://github.com/zkManuel0123/HerbAgent",
+    "links": {},
+    "license": null,
+    "zh": [
+      "将证候映射、靶点检索和网络推理交给不同工具，入口脚本展示调用顺序。",
+      "README 声明 MIT，独立许可文本待核。"
+    ],
+    "en": [
+      "Coordinates syndrome mapping, target lookup and graph analysis in one script.",
+      "MIT is stated in the README. A separate license file was not confirmed."
+    ],
+    "checked": "2026-12-19",
+    "evidence": [
+      {
+        "role": "readme",
+        "url": "https://github.com/zkManuel0123/HerbAgent/blob/main/README.md",
+        "blob_sha": "7a70503cb0b34626f1c83dc9f921b77c96d02d7e"
+      },
+      {
+        "role": "file",
+        "url": "https://github.com/zkManuel0123/HerbAgent/blob/main/model_12_final.py",
+        "blob_sha": "be76c262df82899526739261958a7c0b7112341a"
+      }
+    ]
+  },
+  {
+    "id": "discovery",
+    "group": "research",
+    "name": "TCM Discovery Agents",
+    "access": "partial",
+    "repository": "https://github.com/DYJG-research/tcm-discovery-agents",
+    "links": {},
+    "license": "Apache-2.0",
+    "zh": [
+      "通过离线案例查看候选复方研究记录和配伍规则检查。",
+      "仅含一次案例回放与部分算法，无法重跑全部决策。"
+    ],
+    "en": [
+      "An offline case illustrates candidate formula review and compatibility checks.",
+      "One replay and selected algorithms are available. The full decision process cannot be rerun from this release."
+    ],
+    "checked": "2026-12-19",
+    "evidence": [
+      {
+        "role": "readme",
+        "url": "https://github.com/DYJG-research/tcm-discovery-agents/blob/main/README.md",
+        "blob_sha": "3c62f810fb6bb054edd09e236c5618261e69479c"
+      },
+      {
+        "role": "file",
+        "url": "https://github.com/DYJG-research/tcm-discovery-agents/blob/main/demo/start_demo.py",
+        "blob_sha": "ee03158a7e34e4ccb3fc014cd51662de94911cf1"
+      },
+      {
+        "role": "file",
+        "url": "https://github.com/DYJG-research/tcm-discovery-agents/blob/main/core_algorithms/incompatibility.py",
+        "blob_sha": "06c4cebc5e953c28f921c237a11e7fdddd4c27dc"
+      },
+      {
+        "role": "license",
+        "url": "https://github.com/DYJG-research/tcm-discovery-agents/blob/main/LICENSE",
+        "blob_sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+      }
+    ]
+  },
+  {
+    "id": "deeptcm",
+    "group": "research",
+    "name": "DeepTCM 1.0",
+    "access": "preprint",
+    "repository": null,
+    "links": {
+      "preprint": "https://arxiv.org/abs/2608.18103"
+    },
+    "license": null,
+    "zh": [
+      "以桂枝汤为例，让 11 个专家角色经过三轮质控，分别解释古典理论与现代研究。",
+      "四个模型参与评分，未验证临床效果。"
+    ],
+    "en": [
+      "Eleven roles review classical and modern interpretations of Guizhi decoction over three rounds.",
+      "Four LLMs scored the reports. Clinical benefit was outside the evaluation."
+    ],
+    "checked": "2026-12-19",
+    "evidence": []
+  },
+  {
+    "id": "compound",
+    "group": "research",
+    "name": "TCM compound retrieval",
+    "access": "paper",
+    "repository": null,
+    "links": {
+      "paper": "https://doi.org/10.3390/info16070543"
+    },
+    "license": null,
+    "zh": [
+      "化合物信息检索在结构化查询与向量检索间切换，适合研究同义名与模糊提问。",
+      "检索命中不能证明药效。"
+    ],
+    "en": [
+      "Combines structured queries and vector retrieval for TCM compound questions.",
+      "Retrieval does not establish therapeutic benefit."
+    ],
+    "checked": "2026-12-19",
+    "evidence": []
+  },
+  {
+    "id": "taochronos",
+    "group": "classics",
+    "name": "TaoChronos · 道乃久",
+    "access": "service",
+    "repository": null,
+    "links": {
+      "site": "https://chat.impf.ai/about",
+      "terms": "https://chat.impf.ai/attribution"
+    },
+    "license": null,
+    "zh": [
+      "中医古籍智能体。按年代检索古籍、对读原文、逐字核验引文，追踪术语和方名的历代演变。",
+      "核对录本来源，引用时注明版本及篇章。"
+    ],
+    "en": [
+      "An agent for classical Chinese medical texts. It retrieves passages by period, verifies quotations character by character and traces changes in terminology and formula names.",
+      "Verify the transcription source and cite the edition and chapter."
+    ],
+    "checked": "2026-12-19",
+    "evidence": [],
+    "name_zh": "道乃久（TaoChronos）"
+  },
+  {
+    "id": "deeproot",
+    "group": "classics",
+    "name": "DeepRoot",
+    "access": "source",
+    "repository": "https://github.com/CarlisleMa/deeprootv1",
+    "links": {
+      "preprint": "https://arxiv.org/abs/2606.15931"
+    },
+    "license": "MIT",
+    "zh": [
+      "将《神农本草经》记载映射到经核对的实体，再比较图谱检索和推理。",
+      "留出关联的恢复率与临床有效性分开解读。"
+    ],
+    "en": [
+      "Grounds the Shennong Bencao Jing in a checked graph and separates entity grounding from reasoning.",
+      "Recovery of held-out associations is a retrieval result."
+    ],
+    "checked": "2026-12-19",
+    "evidence": [
+      {
+        "role": "readme",
+        "url": "https://github.com/CarlisleMa/deeprootv1/blob/main/README.md",
+        "blob_sha": "f44f202930b9f6faa813b1ebe657c76bef9dab12"
+      },
+      {
+        "role": "file",
+        "url": "https://github.com/CarlisleMa/deeprootv1/blob/main/scripts/run_eval_a.py",
+        "blob_sha": "bd533c668c3f6763ea54947eba7ea3b0a804b9ee"
+      },
+      {
+        "role": "license",
+        "url": "https://github.com/CarlisleMa/deeprootv1/blob/main/LICENSE",
+        "blob_sha": "ca405e514d3e822905eb5c2d8344f2ab138278c1"
+      }
+    ]
+  },
+  {
+    "id": "rx",
+    "group": "classics",
+    "name": "TCMRxAgent",
+    "access": "source",
+    "repository": "https://github.com/bettermorn/TCMRxAgent",
+    "links": {},
+    "license": null,
+    "zh": [
+      "《伤寒论》方证教学。比较相近候选，展示条文、否定症状和工具轨迹。",
+      "默认使用规则规划，也可选择模型规划。仅供教学。"
+    ],
+    "en": [
+      "Compares similar Shanghan Lun formula patterns with passages, negative findings and tool traces.",
+      "Rule-based planning is the default. Model planning is optional. For teaching only."
+    ],
+    "checked": "2026-12-19",
+    "evidence": [
+      {
+        "role": "readme",
+        "url": "https://github.com/bettermorn/TCMRxAgent/blob/main/README.md",
+        "blob_sha": "3f5103ccd5eff78f6d15abf8769d1fb70af64d37"
+      },
+      {
+        "role": "file",
+        "url": "https://github.com/bettermorn/TCMRxAgent/blob/main/agent/tcmagent/core/planner.py",
+        "blob_sha": "c7c45b30f8dd66cdcd80091733727a4e16ca32a4"
+      }
+    ]
+  },
+  {
+    "id": "book",
+    "group": "classics",
+    "name": "TCMbookAgent",
+    "access": "source",
+    "repository": "https://github.com/SophieHHH1928/TCMbookAgent",
+    "links": {},
+    "license": null,
+    "zh": [
+      "先分类问题，再检索古籍和生成白话解读。可核对译文有无增加原文未述的信息。",
+      "语料、索引与模型需单独配置。"
+    ],
+    "en": [
+      "Routes questions to classical passages and translates the results into modern Chinese.",
+      "Requires corpus, index and model setup. Check commentary against the original."
+    ],
+    "checked": "2026-12-19",
+    "evidence": [
+      {
+        "role": "readme",
+        "url": "https://github.com/SophieHHH1928/TCMbookAgent/blob/main/README.md",
+        "blob_sha": "f006ab72bc6345ffe041bd98aa5a5afa1d05dc7f"
+      },
+      {
+        "role": "file",
+        "url": "https://github.com/SophieHHH1928/TCMbookAgent/blob/main/start_local.py",
+        "blob_sha": "037fd37c3aa22ea8a8e440da906f025e4fdc9762"
+      },
+      {
+        "role": "file",
+        "url": "https://github.com/SophieHHH1928/TCMbookAgent/blob/main/scripts/build_index.py",
+        "blob_sha": "c6bdbc948b7dae04080fbed6a74e6e8f4a508701"
+      }
+    ]
+  },
+  {
+    "id": "waijing",
+    "group": "classics",
+    "name": "TCM_Agentic_Rag",
+    "access": "source",
+    "repository": "https://github.com/eason69113-source/TCM_Agentic_Rag",
+    "links": {},
+    "license": "MIT",
+    "zh": [
+      "围绕《黄帝外经》构建检索、相关性判断、问题改写与重检索流程。",
+      "关注改写后是否改变原意，覆盖范围限特定文本。"
+    ],
+    "en": [
+      "Grades retrieved passages and rewrites weak queries before searching Huangdi Waijing again.",
+      "Test for query drift. Coverage is text-specific."
+    ],
+    "checked": "2026-12-19",
+    "evidence": [
+      {
+        "role": "readme",
+        "url": "https://github.com/eason69113-source/TCM_Agentic_Rag/blob/main/README.md",
+        "blob_sha": "d6b203e1227ae883dd0711a18d28b02931a4b445"
+      },
+      {
+        "role": "file",
+        "url": "https://github.com/eason69113-source/TCM_Agentic_Rag/blob/main/ancient_rag.py",
+        "blob_sha": "e385e018953ee15365b23c97c427e732aa7f4b99"
+      },
+      {
+        "role": "license",
+        "url": "https://github.com/eason69113-source/TCM_Agentic_Rag/blob/main/LICENSE",
+        "blob_sha": "381d55a1161b23fbf8b4608e38562b050ede85ac"
+      }
+    ]
+  },
+  {
+    "id": "shutcm",
+    "group": "classics",
+    "name": "SHUTCM · 古医案知识服务",
+    "access": "paper",
+    "repository": null,
+    "links": {
+      "paper": "https://jim.library.sh.cn/EN/Y2026/V11/I2/31"
+    },
+    "license": null,
+    "zh": [
+      "韩丽等以馆藏古籍医案为材料，研究多个智能体如何抽取、组织和检索知识。",
+      "馆藏数据与实现的公开范围待核。"
+    ],
+    "en": [
+      "Han and colleagues use multiple agents to organize and retrieve historical case records held by Shanghai University of TCM.",
+      "Access to the collection and implementation remains unconfirmed."
+    ],
+    "checked": "2026-12-19",
+    "evidence": []
+  },
+  {
+    "id": "evirar",
+    "group": "dialogue",
+    "name": "EviRAR",
+    "access": "source",
+    "repository": "https://github.com/LeoVinchi774/EviRAR",
+    "links": {},
+    "license": "Apache-2.0",
+    "zh": [
+      "检索证候知识卡与问诊经验卡辅助下一轮追问，可对照 ATCMD-Bench 病例运行。",
+      "两类各 500 张示例卡，需自配推理和嵌入服务。"
+    ],
+    "en": [
+      "Retrieves syndrome and inquiry cards to guide the next question. The runner targets ATCMD-Bench cases.",
+      "Includes 500 example cards per type. Provide inference and embedding endpoints."
+    ],
+    "checked": "2026-12-19",
+    "evidence": [
+      {
+        "role": "readme",
+        "url": "https://github.com/LeoVinchi774/EviRAR/blob/main/README.md",
+        "blob_sha": "4497da0305e5b37d54e1a3747a24d66d8997448c"
+      },
+      {
+        "role": "file",
+        "url": "https://github.com/LeoVinchi774/EviRAR/blob/main/scripts/run_evirar.sh",
+        "blob_sha": "bf03bcd2311968fb58fdd71a5a5043b168540398"
+      },
+      {
+        "role": "file",
+        "url": "https://github.com/LeoVinchi774/EviRAR/blob/main/resources/README.md",
+        "blob_sha": "60f9b91fd84f7cdd2b82f0fed6769767b07333cf"
+      },
+      {
+        "role": "license",
+        "url": "https://github.com/LeoVinchi774/EviRAR/blob/main/LICENSE",
+        "blob_sha": "d645695673349e3947e8e5ae42332d0ac3164cd7"
+      }
+    ]
+  },
+  {
+    "id": "sea",
+    "group": "dialogue",
+    "name": "TCM-SEA · TCM-MisDx",
+    "access": "preprint",
+    "repository": null,
+    "links": {
+      "preprint": "https://arxiv.org/abs/2610.40663"
+    },
+    "license": null,
+    "zh": [
+      "820 个误治后复诊情景。用专家纠错修订技能文档，跟踪模型是否沿用先前失误。",
+      "模型权重固定。未确认完整数据与程序可下载。"
+    ],
+    "en": [
+      "Tests whether an agent persists with failed decisions across 820 simulated follow-ups. Expert feedback edits a skill document.",
+      "Weights stay fixed. Full data and code access were not confirmed."
+    ],
+    "checked": "2026-12-19",
+    "evidence": []
+  },
+  {
+    "id": "jingfang",
+    "group": "dialogue",
+    "name": "JingFang",
+    "access": "preprint",
+    "repository": null,
+    "links": {
+      "preprint": "https://arxiv.org/abs/2502.04345"
+    },
+    "license": null,
+    "zh": [
+      "多角色协同问诊，分开处理个性化追问、辨证和治法建议。",
+      "阅读时区分专用模型微调与角色协作的贡献。"
+    ],
+    "en": [
+      "Coordinates adaptive intake, syndrome differentiation and treatment reasoning across specialist agents.",
+      "Separate the effects of specialist fine-tuning from collaboration."
+    ],
+    "checked": "2026-12-19",
+    "evidence": []
+  },
+  {
+    "id": "magr",
+    "group": "dialogue",
+    "name": "MAGR-TCM",
+    "access": "paper",
+    "repository": null,
+    "links": {
+      "paper": "https://doi.org/10.1186/s13020-026-01485-y"
+    },
+    "license": null,
+    "zh": [
+      "四个角色用妇科医案图谱把口语诉求转为病、证、法、方、药之间的可检查关系。",
+      "分诊安全性只在论文设定的测试集上评估。"
+    ],
+    "en": [
+      "Four agents map colloquial gynecology questions to a graph linking diseases, patterns, principles, formulas and herbs.",
+      "Triage safety results apply to the study test set."
+    ],
+    "checked": "2026-12-19",
+    "evidence": []
+  },
+  {
+    "id": "cmagent",
+    "group": "dialogue",
+    "name": "TCM-CMagent",
+    "access": "paper",
+    "repository": null,
+    "links": {
+      "paper": "https://doi.org/10.14148/j.issn.1672-0482.2026.1754"
+    },
+    "license": null,
+    "zh": [
+      "先规范化症状与检索，再由诊断、开方两个角色交换结构化结果。",
+      "文本重合分数难以反映处方安全。"
+    ],
+    "en": [
+      "Normalizes symptoms and retrieves evidence before two roles exchange structured diagnostic and prescription outputs.",
+      "Text overlap is a weak proxy for safety."
+    ],
+    "checked": "2026-12-19",
+    "evidence": []
+  },
+  {
+    "id": "cdtd",
+    "group": "dialogue",
+    "name": "CDTD-Agent",
+    "access": "paper",
+    "repository": null,
+    "links": {
+      "paper": "https://doi.org/10.3389/fdgth.2026.1923975"
+    },
+    "license": null,
+    "zh": [
+      "内分泌、中医和健康管理三个角色在混合检索后合成糖尿病案例报告。",
+      "单病例专家评分试点，外推范围很小。"
+    ],
+    "en": [
+      "Combines endocrinology, TCM and health-management perspectives in one diabetes report after hybrid retrieval.",
+      "An expert-rated pilot with one case."
+    ],
+    "checked": "2026-12-19",
+    "evidence": []
+  },
+  {
+    "id": "planner",
+    "group": "dialogue",
+    "name": "wang54/TCM_Agent",
+    "access": "source",
+    "repository": "https://github.com/wang54/TCM_Agent",
+    "links": {},
+    "license": "MIT",
+    "zh": [
+      "结构化接诊、分诊、并行规划和安全复核。事件可回放，适合学习编排。",
+      "默认 mock 模式能检查流程，无法衡量模型质量。"
+    ],
+    "en": [
+      "Runs intake, triage, parallel planning and review with replayable events.",
+      "Default mock mode tests control flow only."
+    ],
+    "checked": "2026-12-19",
+    "evidence": [
+      {
+        "role": "readme",
+        "url": "https://github.com/wang54/TCM_Agent/blob/main/README.md",
+        "blob_sha": "92d106cd984ba542f1edd033f92cefd7b688fee9"
+      },
+      {
+        "role": "file",
+        "url": "https://github.com/wang54/TCM_Agent/blob/main/python/main.py",
+        "blob_sha": "54455fb4bf2b7fb25fbe42edd11fee213336e5c9"
+      },
+      {
+        "role": "license",
+        "url": "https://github.com/wang54/TCM_Agent/blob/main/LICENSE",
+        "blob_sha": "14fac913ccf80234b1848540089a3bbcb6e5283d"
+      }
+    ]
+  },
+  {
+    "id": "orchestrator",
+    "group": "dialogue",
+    "name": "Rysnz/Tcm-agent-system",
+    "access": "source",
+    "repository": "https://github.com/Rysnz/Tcm-agent-system",
+    "links": {},
+    "license": null,
+    "zh": [
+      "以会话状态记录问诊进度，在追问循环前后安排风险检查。",
+      "建议分别统计关键词规则的漏检和误报。"
+    ],
+    "en": [
+      "Persists intake state and calls safety checks around a question loop.",
+      "Test missed alerts and false positives separately."
+    ],
+    "checked": "2026-12-19",
+    "evidence": [
+      {
+        "role": "readme",
+        "url": "https://github.com/Rysnz/Tcm-agent-system/blob/master/README.md",
+        "blob_sha": "f593b9b8346e8a22eb515155e10d389058ae4aa3"
+      },
+      {
+        "role": "file",
+        "url": "https://github.com/Rysnz/Tcm-agent-system/blob/master/apps/agents/orchestrator.py",
+        "blob_sha": "eee9eb45f3f3d31a576d9555fd693a60060cd628"
+      },
+      {
+        "role": "file",
+        "url": "https://github.com/Rysnz/Tcm-agent-system/blob/master/apps/agents/safety_agent.py",
+        "blob_sha": "89f4411dd75fc93037090d800ca32034d29d8a86"
+      }
+    ]
+  },
+  {
+    "id": "ragguard",
+    "group": "dialogue",
+    "name": "djp0417/tcm-rag-agent",
+    "access": "source",
+    "repository": "https://github.com/djp0417/tcm-rag-agent",
+    "links": {},
+    "license": "MIT",
+    "zh": [
+      "信息不足时先追问，再做文档重排和风险分级，另提供 MCP 接口。",
+      "外部模型与重排服务可能影响结果。"
+    ],
+    "en": [
+      "Requests missing details before retrieval, reranking and rule-based review. Includes an MCP interface.",
+      "External model and reranker choices can change outcomes."
+    ],
+    "checked": "2026-12-19",
+    "evidence": [
+      {
+        "role": "readme",
+        "url": "https://github.com/djp0417/tcm-rag-agent/blob/main/README.md",
+        "blob_sha": "20b54c284561d375c1851558fa2125967d002903"
+      },
+      {
+        "role": "file",
+        "url": "https://github.com/djp0417/tcm-rag-agent/blob/main/app/safety/tiers.py",
+        "blob_sha": "a653f65de1de67bf15e1205e066753b94d0d1a1a"
+      },
+      {
+        "role": "license",
+        "url": "https://github.com/djp0417/tcm-rag-agent/blob/main/LICENSE",
+        "blob_sha": "9dc2af3e7b791c2d15ca77f47d84f96123fbaea6"
+      }
+    ]
+  },
+  {
+    "id": "minicode",
+    "group": "dialogue",
+    "name": "Frrrrrranz/TCM-Agent",
+    "access": "source",
+    "repository": "https://github.com/Frrrrrranz/TCM-Agent",
+    "links": {},
+    "license": "MIT",
+    "zh": [
+      "TypeScript 负责模型与工具的调用循环，Python MCP 服务提供医案与本草检索。",
+      "与 AITCM 的同名项目不同，语料授权须单独核查。"
+    ],
+    "en": [
+      "A TypeScript loop calls Python MCP tools for case and herb retrieval.",
+      "Distinct from AITCM/TCM-Agent. Check corpus rights separately."
+    ],
+    "checked": "2026-12-19",
+    "evidence": [
+      {
+        "role": "readme",
+        "url": "https://github.com/Frrrrrranz/TCM-Agent/blob/main/README.md",
+        "blob_sha": "5a9f903942ab54ff7c4e497d70a4e0a2ff5d658b"
+      },
+      {
+        "role": "file",
+        "url": "https://github.com/Frrrrrranz/TCM-Agent/blob/main/src/agent-loop.ts",
+        "blob_sha": "ec99858494e77a9bf8a8e224cb37ebfa9650e2ed"
+      },
+      {
+        "role": "license",
+        "url": "https://github.com/Frrrrrranz/TCM-Agent/blob/main/LICENSE",
+        "blob_sha": "a56677e921f8eba595ff401ef464dbe65db96230"
+      }
+    ]
+  },
+  {
+    "id": "km",
+    "group": "dialogue",
+    "name": "KM-Agent",
+    "access": "source",
+    "repository": "https://github.com/wonyung-lee/km-agent",
+    "links": {
+      "paper": "https://doi.org/10.3390/app16073377"
+    },
+    "license": "CC BY 4.0",
+    "zh": [
+      "传统东亚医学对照项目。用三种工具查 4,780 条元数据，比较开启和关闭工具的结果。",
+      "包含中医评测，原始术语体系跨地区。"
+    ],
+    "en": [
+      "An East Asian medicine comparison project with three tools over 4,780 records and a no-tool baseline.",
+      "Its TCM tests draw on terminology from several traditions."
+    ],
+    "checked": "2026-12-19",
+    "evidence": [
+      {
+        "role": "readme",
+        "url": "https://github.com/wonyung-lee/km-agent/blob/main/README.md",
+        "blob_sha": "a12d7397a0fd839e82043adecd395ef73aec81de"
+      },
+      {
+        "role": "file",
+        "url": "https://github.com/wonyung-lee/km-agent/blob/main/2_km_agent_core.py",
+        "blob_sha": "532d04b23208c0207d8442228be713bd5d82cfba"
+      },
+      {
+        "role": "license",
+        "url": "https://github.com/wonyung-lee/km-agent/blob/main/LICENSE",
+        "blob_sha": "21b389f7f2cf080c26250d4a684ed443ff2fd32c"
+      }
+    ]
+  },
+  {
+    "id": "acuagent",
+    "group": "specialty",
+    "name": "AcuModel · AcuAgent",
+    "access": "sample",
+    "repository": "https://github.com/mosheng555/AcuModel-And-AcuAgent",
+    "links": {
+      "paper": "https://doi.org/10.1016/j.engappai.2026.116139"
+    },
+    "license": null,
+    "zh": [
+      "按意图分流，利用穴位与症状图谱反向寻找缺失信息，并据此追问。",
+      "仓库有示例，完整权重和微调数据须申请，仅限非商业学术用途。"
+    ],
+    "en": [
+      "Routes acupuncture questions and uses a graph to elicit missing findings.",
+      "Samples are public. Full weights and tuning data require a noncommercial academic request."
+    ],
+    "checked": "2026-12-19",
+    "evidence": [
+      {
+        "role": "readme",
+        "url": "https://github.com/mosheng555/AcuModel-And-AcuAgent/blob/main/README.md",
+        "blob_sha": "71d6a3692ed797c74e26bb3ca7bb5d6e28a410ee"
+      }
+    ]
+  },
+  {
+    "id": "acugpt",
+    "group": "specialty",
+    "name": "AcuGPT-Agent",
+    "access": "paper",
+    "repository": null,
+    "links": {
+      "paper": "https://doi.org/10.1016/j.neucom.2025.131116"
+    },
+    "license": null,
+    "zh": [
+      "以不孕症针灸研究为场景，在专病图谱与多个知识库间路由，引入 EvalAcu。",
+      "本次未确认配套代码可下载。"
+    ],
+    "en": [
+      "Routes queries across specialist knowledge bases and an infertility-focused acupuncture graph. Introduces EvalAcu.",
+      "A working code link was not confirmed."
+    ],
+    "checked": "2026-12-19",
+    "evidence": []
+  },
+  {
+    "id": "mcm",
+    "group": "specialty",
+    "name": "MCM",
+    "access": "source",
+    "repository": "https://github.com/JerryMazeyu/MCM",
+    "links": {
+      "paper": "https://doi.org/10.1109/ICIP55913.2025.11084334"
+    },
+    "license": null,
+    "zh": [
+      "问诊模块把多源检索结果和 MedDr 的医学图像输出纳入病史上下文。",
+      "需另核实影像模型、权重与数据条件。"
+    ],
+    "en": [
+      "Combines multi-source retrieval with MedDr image outputs during consultation.",
+      "Check image model, weight and data requirements separately."
+    ],
+    "checked": "2026-12-19",
+    "evidence": [
+      {
+        "role": "readme",
+        "url": "https://github.com/JerryMazeyu/MCM/blob/main/README.md",
+        "blob_sha": "25c6b56185e65e6c162d4ceb65228713608b0309"
+      },
+      {
+        "role": "file",
+        "url": "https://github.com/JerryMazeyu/MCM/blob/main/demo.py",
+        "blob_sha": "7f4820f6448efb830bac37c68f41bfccaf6d0bbb"
+      }
+    ]
+  },
+  {
+    "id": "lingshu",
+    "group": "specialty",
+    "name": "LingshuSmartLink · 灵枢智联",
+    "access": "source",
+    "repository": "https://github.com/LiangRichard13/LingshuSmartLink",
+    "links": {},
+    "license": null,
+    "zh": [
+      "舌象分析、问诊和古籍检索共享任务调度。可对比交互与批量案例入口。",
+      "舌象分类受采集条件影响，建议分项评估。"
+    ],
+    "en": [
+      "Coordinates tongue-image classification, questioning and text retrieval through interactive and case-based entry points.",
+      "Report image performance by acquisition condition."
+    ],
+    "checked": "2026-12-19",
+    "evidence": [
+      {
+        "role": "readme",
+        "url": "https://github.com/LiangRichard13/LingshuSmartLink/blob/master/README.md",
+        "blob_sha": "b9923ef0bd952844c49c3ab940e9cf4e490e726c"
+      },
+      {
+        "role": "file",
+        "url": "https://github.com/LiangRichard13/LingshuSmartLink/blob/master/backend/agentsRunner.py",
+        "blob_sha": "79abc9fb166db5012161b1d4461025dd292b389c"
+      }
+    ]
+  },
+  {
+    "id": "derm",
+    "group": "specialty",
+    "name": "DERM-3R",
+    "access": "preprint",
+    "repository": null,
+    "links": {
+      "preprint": "https://arxiv.org/abs/2604.09596"
+    },
+    "license": null,
+    "zh": [
+      "把皮损识别、多视图表征、整体辨证拆为三个角色，观察中间判断如何传递。",
+      "微调使用 103 例银屑病病例，跨病种泛化待评。"
+    ],
+    "en": [
+      "Three roles handle lesion recognition, multi-view representation and syndrome reasoning.",
+      "Fine-tuned on 103 psoriasis cases. Cross-condition generalization is uncertain."
+    ],
+    "checked": "2026-12-19",
+    "evidence": []
+  },
+  {
+    "id": "opentcm",
+    "group": "tools",
+    "name": "OpenTCM",
+    "access": "source",
+    "repository": "https://github.com/OpenTCM01/OpenTCM",
+    "links": {
+      "preprint": "https://arxiv.org/abs/2504.20118"
+    },
+    "license": null,
+    "zh": [
+      "用段落索引和图谱连接古籍与现代文献，适合做带出处问答的检索基线。",
+      "当前应用与论文快照有别，需自备合规语料和索引。"
+    ],
+    "en": [
+      "Links classical passages and modern literature for source-traceable GraphRAG.",
+      "The current app differs from the paper snapshot. Supply permitted corpora and indexes."
+    ],
+    "checked": "2026-12-19",
+    "evidence": [
+      {
+        "role": "readme",
+        "url": "https://github.com/OpenTCM01/OpenTCM/blob/main/README.md",
+        "blob_sha": "a8922132f426882dbe39786ab88b20fb0a1eb3e0"
+      },
+      {
+        "role": "file",
+        "url": "https://github.com/OpenTCM01/OpenTCM/blob/main/scripts/build_paragraph_kg_index.py",
+        "blob_sha": "d900c719460ec07370094959285b96325dbc30f7"
+      }
+    ]
+  },
+  {
+    "id": "literature",
+    "group": "tools",
+    "name": "tcm-literature-agent",
+    "access": "source",
+    "repository": "https://github.com/gregoryjing/tcm-literature-agent",
+    "links": {},
+    "license": "MIT",
+    "zh": [
+      "术语归一后按记录组装答案。用回归脚本检查检索排序有无退步。",
+      "示例库未覆盖全部测试条件。"
+    ],
+    "en": [
+      "Normalizes terminology, assembles answers from records and checks for retrieval regressions.",
+      "Demo data cover only part of the test suite."
+    ],
+    "checked": "2026-12-19",
+    "evidence": [
+      {
+        "role": "readme",
+        "url": "https://github.com/gregoryjing/tcm-literature-agent/blob/main/README.md",
+        "blob_sha": "1733cf80e02b327ef6e509f77fc5bc9cbd749b3b"
+      },
+      {
+        "role": "file",
+        "url": "https://github.com/gregoryjing/tcm-literature-agent/blob/main/scripts/gate.py",
+        "blob_sha": "41de8b132d35fe97a62c9e9d5277d382eb15b988"
+      },
+      {
+        "role": "license",
+        "url": "https://github.com/gregoryjing/tcm-literature-agent/blob/main/LICENSE",
+        "blob_sha": "149a2ad8ed79c66865dc890a6fecaef2476a3235"
+      }
+    ]
+  },
+  {
+    "id": "wiki",
+    "group": "tools",
+    "name": "tcm-wiki-mcp",
+    "access": "source",
+    "repository": "https://github.com/lvlei25/tcm-wiki-mcp",
+    "links": {},
+    "license": "MIT",
+    "zh": [
+      "把五部古籍的 Obsidian 笔记接入 MCP，支持全文检索、条目回查与双向链接。",
+      "打包元数据声明 MIT，录本文本授权另核。"
+    ],
+    "en": [
+      "Exposes full-text search, entry lookup and backlinks over Obsidian notes on five classics via MCP.",
+      "Package metadata declares MIT. Check transcription rights separately."
+    ],
+    "checked": "2026-12-19",
+    "evidence": [
+      {
+        "role": "readme",
+        "url": "https://github.com/lvlei25/tcm-wiki-mcp/blob/main/README.md",
+        "blob_sha": "b918f355619e7701a116efa7a1cb50521e95f7dc"
+      },
+      {
+        "role": "file",
+        "url": "https://github.com/lvlei25/tcm-wiki-mcp/blob/main/src/tcm_wiki_mcp/server.py",
+        "blob_sha": "25400de45f5e1dbe84e177e76daef145b396bcb0"
+      },
+      {
+        "role": "license",
+        "url": "https://github.com/lvlei25/tcm-wiki-mcp/blob/main/pyproject.toml",
+        "blob_sha": "eb41a78a76999556adf592d54955a9375d4d50fc"
+      }
+    ]
+  },
+  {
+    "id": "apus",
+    "group": "tools",
+    "name": "APUS Medical MCP",
+    "access": "source",
+    "repository": "https://github.com/quafulz/apus-medical-mcp-server",
+    "links": {},
+    "license": "Apache-2.0",
+    "zh": [
+      "将智草、奇黄医疗服务接入 MCP，便于查看远程服务的工具封装。",
+      "需要服务密钥，适配器许可不涵盖远端服务。"
+    ],
+    "en": [
+      "Wraps APUS medical services as MCP tools for remote requests.",
+      "A service key is required. Adapter licensing excludes the remote service."
+    ],
+    "checked": "2026-12-19",
+    "evidence": [
+      {
+        "role": "readme",
+        "url": "https://github.com/quafulz/apus-medical-mcp-server/blob/main/README.md",
+        "blob_sha": "3d5ce600c06f37ccf73ae6907bd7afad13ac1e5d"
+      },
+      {
+        "role": "file",
+        "url": "https://github.com/quafulz/apus-medical-mcp-server/blob/main/src/mcp_server_doctor/__init__.py",
+        "blob_sha": "2277a81ba4ca73963adbd5458b46c3f2dde06e2f"
+      },
+      {
+        "role": "license",
+        "url": "https://github.com/quafulz/apus-medical-mcp-server/blob/main/LICENSE",
+        "blob_sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+      }
+    ]
+  },
+  {
+    "id": "acukg",
+    "group": "tools",
+    "name": "AcuKG · yimingli99",
+    "access": "data",
+    "repository": "https://github.com/yimingli99/AcuKG-Knowledge-graph-for-medical-acupuncture",
+    "links": {},
+    "license": null,
+    "zh": [
+      "将腧穴术语、解剖、本体、临床试验和文献相连，提供多语词表。",
+      "与 AcuAgent 文中的同名图谱是否同源尚未确认。"
+    ],
+    "en": [
+      "Connects acupuncture terminology to anatomical ontologies, clinical trials and literature. Includes a multilingual vocabulary.",
+      "Identity with AcuAgent’s similarly named graph is unconfirmed."
+    ],
+    "checked": "2026-12-19",
+    "evidence": [
+      {
+        "role": "readme",
+        "url": "https://github.com/yimingli99/AcuKG-Knowledge-graph-for-medical-acupuncture/blob/main/README",
+        "blob_sha": "ab0edbccd833fece06dab190a2099d38b474fc87"
+      },
+      {
+        "role": "file",
+        "url": "https://github.com/yimingli99/AcuKG-Knowledge-graph-for-medical-acupuncture/blob/main/local_acupoint_vocabulary.csv",
+        "blob_sha": "eb6ca883e0f8c6eceaafdafb3e350055e2b601c2"
+      }
+    ]
+  },
+  {
+    "id": "skillbank",
+    "group": "tools",
+    "name": "TaoTCM-Hermes-SkillBank",
+    "access": "source",
+    "repository": "https://github.com/pariskang/TaoTCM-Hermes-SkillBank",
+    "links": {},
+    "license": null,
+    "zh": [
+      "按古籍文体分流，把原文位置和哈希随标注保存，再生成可版本管理的技能包。",
+      "离线模式使用启发式规则，需另评估语义标注。"
+    ],
+    "en": [
+      "Routes passages by genre and records text offsets and hashes when building versioned skills.",
+      "Offline mode uses heuristics. Evaluate semantic annotation separately."
+    ],
+    "checked": "2026-12-19",
+    "evidence": [
+      {
+        "role": "readme",
+        "url": "https://github.com/pariskang/TaoTCM-Hermes-SkillBank/blob/main/README.md",
+        "blob_sha": "4caea1fc45740300b2b7ebea2257ed4bdb24ab12"
+      },
+      {
+        "role": "file",
+        "url": "https://github.com/pariskang/TaoTCM-Hermes-SkillBank/blob/main/src/canon_tcm_hermes/cli.py",
+        "blob_sha": "b2905fec61dc621e4947d2cac9834cfa512f8bbb"
+      }
+    ]
+  },
+  {
+    "id": "readskill",
+    "group": "tools",
+    "name": "erikgqp8645/tcm-agents",
+    "access": "skill",
+    "repository": "https://github.com/erikgqp8645/tcm-agents",
+    "links": {},
+    "license": "MIT",
+    "zh": [
+      "以《伤寒明理论》为例，按篇拆解并回溯仲景经文，定义角色间交换格式。",
+      "辨证、方剂和医案等角色仍以模板为主。"
+    ],
+    "en": [
+      "Links chapters of Shanghan Mingli Lun back to Zhang Zhongjing’s passages and defines role handoffs.",
+      "Other roles are largely templates."
+    ],
+    "checked": "2026-12-19",
+    "evidence": [
+      {
+        "role": "readme",
+        "url": "https://github.com/erikgqp8645/tcm-agents/blob/main/README.md",
+        "blob_sha": "ef6e7d782f2975e1f9787e901129b363d82ec0dc"
+      },
+      {
+        "role": "file",
+        "url": "https://github.com/erikgqp8645/tcm-agents/blob/main/skills/tcm-text-analyzer/SKILL.md",
+        "blob_sha": "f9d9b306c06157c2076ee7d7864540b405f83f2c"
+      },
+      {
+        "role": "license",
+        "url": "https://github.com/erikgqp8645/tcm-agents/blob/main/LICENSE",
+        "blob_sha": "6d2fc1dde8b69bf484e07609501e09501d9fdbab"
+      }
+    ]
+  },
+  {
+    "id": "jingfang-skill",
+    "group": "tools",
+    "name": "Jingfang Knowledge Agent",
+    "access": "skill",
+    "repository": "https://github.com/liujunxibaba/tcm-jingfang-knowledge-agent",
+    "links": {},
+    "license": null,
+    "zh": [
+      "将经方条文、讲义与医案分层检索，区分出处声明和原文核实。",
+      "未随仓提供独立 SQLite 方剂库。"
+    ],
+    "en": [
+      "Searches classical formula passages, lectures and cases while distinguishing attributed sources from checked text.",
+      "The independent SQLite formula database is excluded."
+    ],
+    "checked": "2026-12-19",
+    "evidence": [
+      {
+        "role": "readme",
+        "url": "https://github.com/liujunxibaba/tcm-jingfang-knowledge-agent/blob/main/README.md",
+        "blob_sha": "d6b5e63ab5439c8df1479cd52ca4f87071826177"
+      },
+      {
+        "role": "file",
+        "url": "https://github.com/liujunxibaba/tcm-jingfang-knowledge-agent/blob/main/SKILL.md",
+        "blob_sha": "9472a9a816379d9b69a6f81b5c360b1b3a801b98"
+      },
+      {
+        "role": "file",
+        "url": "https://github.com/liujunxibaba/tcm-jingfang-knowledge-agent/blob/main/scripts/query_formulas.py",
+        "blob_sha": "d34423128850795f691b81ed4eadd47693d14f7a"
+      }
+    ]
+  },
+  {
+    "id": "powers",
+    "group": "tools",
+    "name": "Oh My TCM Powers",
+    "access": "skill",
+    "repository": "https://github.com/skyfiredao/oh-my-tcmpowers",
+    "links": {},
+    "license": "GPL-3.0",
+    "zh": [
+      "将不同学派的方药、脉象与腧穴规则拆成技能，由上层角色分派任务。",
+      "多条规则得出相似答案仍需外部证据。"
+    ],
+    "en": [
+      "Dispatches modular skills for classical frameworks, pulse concepts and acupoints.",
+      "Agreement across rules still needs independent evidence."
+    ],
+    "checked": "2026-12-19",
+    "evidence": [
+      {
+        "role": "readme",
+        "url": "https://github.com/skyfiredao/oh-my-tcmpowers/blob/main/README.md",
+        "blob_sha": "8e89dcf01676769c553b59aa7b0695f156affe6b"
+      },
+      {
+        "role": "file",
+        "url": "https://github.com/skyfiredao/oh-my-tcmpowers/blob/main/skills/omtp-core-yyd/SKILL.md",
+        "blob_sha": "c6b52c88fc9874f3a023a53b7998f04b69f18b4f"
+      },
+      {
+        "role": "license",
+        "url": "https://github.com/skyfiredao/oh-my-tcmpowers/blob/main/LICENSE",
+        "blob_sha": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7"
+      }
+    ]
+  },
+  {
+    "id": "atcmd",
+    "group": "benchmarks",
+    "name": "ATCMD-Bench · TCMD-Eval",
+    "access": "source",
+    "repository": "https://github.com/mazai-xiangji/ATCMD-Bench",
+    "links": {
+      "paper": "https://doi.org/10.1016/j.patcog.2026.113679"
+    },
+    "license": "Apache-2.0",
+    "zh": [
+      "患者、助手、医生和专家模拟四诊交互，分别考察信息收集和最终辨证。",
+      "数据从项目页另行获取，需记录模拟器和评分模型版本。"
+    ],
+    "en": [
+      "Simulates four roles to evaluate evidence gathering and final syndrome differentiation separately.",
+      "The dataset is linked separately. Record simulator and judge versions."
+    ],
+    "checked": "2026-12-19",
+    "evidence": [
+      {
+        "role": "readme",
+        "url": "https://github.com/mazai-xiangji/ATCMD-Bench/blob/main/README.md",
+        "blob_sha": "a5e50718d5143e28c9a6431bd3140f5d9a2affe4"
+      },
+      {
+        "role": "file",
+        "url": "https://github.com/mazai-xiangji/ATCMD-Bench/blob/main/main.py",
+        "blob_sha": "11d09a05563dd234707618c103d1c34581712f62"
+      },
+      {
+        "role": "license",
+        "url": "https://github.com/mazai-xiangji/ATCMD-Bench/blob/main/LICENSE",
+        "blob_sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+      }
+    ]
+  },
+  {
+    "id": "robust",
+    "group": "benchmarks",
+    "name": "TCM-RobustSDT",
+    "access": "data",
+    "repository": "https://github.com/DYJG-research/TCM-RobustSDT",
+    "links": {
+      "data": "https://doi.org/10.6084/m9.figshare.33054974"
+    },
+    "license": "Apache-2.0",
+    "zh": [
+      "700 组基例各含原版、删减、口语、冲突四种输入。另含 150 份纵向医案共 501 诊。",
+      "按原病例分组，防止改写版本跨集合泄漏。"
+    ],
+    "en": [
+      "Each of 700 cases has original, reduced, colloquial and conflicting inputs. Another 150 longitudinal records cover 501 visits.",
+      "Split by source case to avoid leaking variants."
+    ],
+    "checked": "2026-12-19",
+    "evidence": [
+      {
+        "role": "readme",
+        "url": "https://github.com/DYJG-research/TCM-RobustSDT/blob/main/README.md",
+        "blob_sha": "75de2848dc6069929f8e8f5c0d2dbb47a4c38868"
+      },
+      {
+        "role": "license",
+        "url": "https://github.com/DYJG-research/TCM-RobustSDT/blob/main/LICENSE",
+        "blob_sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+      }
+    ]
+  },
+  {
+    "id": "reason",
+    "group": "benchmarks",
+    "name": "TCMClinicalReason-Bench",
+    "access": "gated",
+    "repository": "https://github.com/NJUCM-BJUCM-TCM-AI/TCMClinicalReason-Bench",
+    "links": {},
+    "license": "CC BY-NC 4.0",
+    "zh": [
+      "2,000 例分为七个推理环节，评估各环节内容与跨环节一致性。",
+      "输入公开，金标准保留，由项目组评分。"
+    ],
+    "en": [
+      "Evaluates seven reasoning stages and their consistency across 2,000 cases.",
+      "Inputs are public. The team retains gold labels and scores submissions."
+    ],
+    "checked": "2026-12-19",
+    "evidence": [
+      {
+        "role": "readme",
+        "url": "https://github.com/NJUCM-BJUCM-TCM-AI/TCMClinicalReason-Bench/blob/main/README.md",
+        "blob_sha": "60224d3e76d67f4c758faa6f601b981016a219df"
+      },
+      {
+        "role": "file",
+        "url": "https://github.com/NJUCM-BJUCM-TCM-AI/TCMClinicalReason-Bench/blob/main/code/inference_api.py",
+        "blob_sha": "32ec7f605ad2d0f9d601d49b87e1b27a2ed8bbbb"
+      },
+      {
+        "role": "license",
+        "url": "https://github.com/NJUCM-BJUCM-TCM-AI/TCMClinicalReason-Bench/blob/main/LICENSE",
+        "blob_sha": "fe463e0f7888bbf8b82e42d55f5743508ddafb7e"
+      }
+    ]
+  },
+  {
+    "id": "pa",
+    "group": "benchmarks",
+    "name": "TCMEval-PA",
+    "access": "data",
+    "repository": null,
+    "links": {
+      "paper": "https://doi.org/10.1038/s41597-025-06387-6",
+      "data": "https://doi.org/10.6084/m9.figshare.29651261.v3"
+    },
+    "license": null,
+    "zh": [
+      "328 道中药审方选择题，覆盖规范性与适宜性，可检验规则引用。",
+      "数据 v3 为 CC BY 4.0，题库分数不能替代真实审方评估。"
+    ],
+    "en": [
+      "Tests prescription rules and appropriateness through 328 multiple-choice questions.",
+      "Data v3 use CC BY 4.0. Test live prescription review separately."
+    ],
+    "checked": "2026-12-19",
+    "evidence": []
+  },
+  {
+    "id": "hal",
+    "group": "benchmarks",
+    "name": "TCMPHal",
+    "access": "paper",
+    "repository": null,
+    "links": {
+      "paper": "https://aclanthology.org/2026.lrec-1.552/"
+    },
+    "license": null,
+    "zh": [
+      "10,000 对中药学问答带幻觉标注，适合检验系统能否识别错误断言。",
+      "论文入口。错误检测率和生成错误率是两项指标。"
+    ],
+    "en": [
+      "Offers 10,000 annotated pharmacy question–answer pairs for hallucination detection.",
+      "Paper link. Error detection and error generation require separate measures."
+    ],
+    "checked": "2026-12-19",
+    "evidence": []
+  },
+  {
+    "id": "best",
+    "group": "benchmarks",
+    "name": "TCM-BEST4SDT",
+    "access": "data",
+    "repository": "https://github.com/DYJG-research/TCM-BEST4SDT",
+    "links": {
+      "paper": "https://doi.org/10.1038/s41597-026-07587-4",
+      "data": "https://doi.org/10.6084/m9.figshare.30615956"
+    },
+    "license": "Apache-2.0",
+    "zh": [
+      "600 题包含知识、伦理、内容安全和辨证论治，配有方证匹配评分模型。",
+      "数据 CC BY 4.0。报告方证评分模型版本。"
+    ],
+    "en": [
+      "Covers knowledge, ethics, safety and syndrome-based treatment in 600 questions.",
+      "Data use CC BY 4.0. Report the formula–pattern reward model version."
+    ],
+    "checked": "2026-12-19",
+    "evidence": [
+      {
+        "role": "readme",
+        "url": "https://github.com/DYJG-research/TCM-BEST4SDT/blob/main/README.md",
+        "blob_sha": "ef969ca95edbb8f3ce83c377055b371f72ff2354"
+      },
+      {
+        "role": "license",
+        "url": "https://github.com/DYJG-research/TCM-BEST4SDT/blob/main/LICENSE",
+        "blob_sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+      }
+    ]
+  },
+  {
+    "id": "ladder",
+    "group": "benchmarks",
+    "name": "TCM-Ladder",
+    "access": "data",
+    "repository": "https://github.com/orangeshushu/TCM-Ladder",
+    "links": {
+      "preprint": "https://arxiv.org/abs/2505.24063",
+      "data": "https://huggingface.co/datasets/timzzyus/TCM-Ladder"
+    },
+    "license": "Apache-2.0",
+    "zh": [
+      "图像、视频与文本题覆盖视觉理解和诊断对话等任务。",
+      "对话题与自由追问式患者模拟应分开计分。"
+    ],
+    "en": [
+      "Tests visual comprehension and diagnostic dialogue across text, images and video.",
+      "Score scripted dialogue separately from adaptive patient simulation."
+    ],
+    "checked": "2026-12-19",
+    "evidence": [
+      {
+        "role": "readme",
+        "url": "https://github.com/orangeshushu/TCM-Ladder/blob/main/README.md",
+        "blob_sha": "7e8379dd9a037f98d3062af1cdf059abf8d87be4"
+      },
+      {
+        "role": "license",
+        "url": "https://github.com/orangeshushu/TCM-Ladder/blob/main/LICENSE",
+        "blob_sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+      }
+    ]
+  },
+  {
+    "id": "acueval",
+    "group": "benchmarks",
+    "name": "AcupunctureEval",
+    "access": "data",
+    "repository": null,
+    "links": {
+      "data": "https://huggingface.co/datasets/hf-anon-9-1/AcupunctureEval"
+    },
+    "license": null,
+    "zh": [
+      "针灸理论、腧穴识别及视频理解，适合定位视觉模块的错误。",
+      "核对匿名数据卡与版本，视频答题无法验证操作安全。"
+    ],
+    "en": [
+      "Covers acupuncture knowledge, point recognition and video understanding.",
+      "Check the anonymous dataset card and revision. Video QA cannot validate procedural safety."
+    ],
+    "checked": "2026-12-19",
+    "evidence": []
+  },
+  {
+    "id": "linglan",
+    "group": "benchmarks",
+    "name": "LingLanMedBench",
+    "access": "data",
+    "repository": "https://github.com/TCMAI-BJTU/LingLan",
+    "links": {
+      "preprint": "https://arxiv.org/abs/2602.01779",
+      "data": "https://huggingface.co/datasets/TCMLLM/LingLan"
+    },
+    "license": null,
+    "zh": [
+      "五域 13 项任务，含古籍与病历实体抽取。Full 版 25,620 条。",
+      "Hard 版 5,200 条是子集，不能相加。"
+    ],
+    "en": [
+      "Thirteen tasks in five domains include entity extraction from classics and medical records. Full has 25,620 items.",
+      "Hard is a 5,200-item subset of Full."
+    ],
+    "checked": "2026-12-19",
+    "evidence": [
+      {
+        "role": "readme",
+        "url": "https://github.com/TCMAI-BJTU/LingLan/blob/master/README.md",
+        "blob_sha": "a8fa4878164a3b59d9502a6ddaf20adddc096f7f"
+      },
+      {
+        "role": "file",
+        "url": "https://github.com/TCMAI-BJTU/LingLan/blob/master/data/README.md",
+        "blob_sha": "346e060750cf26e6366c15ce3f52410bfd6a314d"
+      }
+    ]
+  },
+  {
+    "id": "mtcmb",
+    "group": "benchmarks",
+    "name": "MTCMB",
+    "access": "data",
+    "repository": null,
+    "links": {
+      "paper": "https://doi.org/10.1038/s41597-026-07967-w",
+      "data": "https://zenodo.org/records/20465629"
+    },
+    "license": null,
+    "zh": [
+      "五大类、12 个子集，覆盖知识、理解、推理、处方与安全。",
+      "按子任务报告，关注安全题占比。"
+    ],
+    "en": [
+      "Twelve subsets cover knowledge, comprehension, reasoning, prescription and safety.",
+      "Report per-task results and the fraction of safety items."
+    ],
+    "checked": "2026-12-19",
+    "evidence": []
+  },
+  {
+    "id": "tcmbench",
+    "group": "benchmarks",
+    "name": "TCMBench",
+    "access": "data",
+    "repository": "https://github.com/ywjawmw/TCMBench",
+    "links": {},
+    "license": null,
+    "zh": [
+      "6,482 道问答，其中 1,300 道附标准解析，可比较选项和解释。",
+      "静态基线，无法测量主动问诊或工具选择。"
+    ],
+    "en": [
+      "Offers 6,482 questions, including 1,300 with official explanations.",
+      "A static baseline that leaves questioning and tool choice untested."
+    ],
+    "checked": "2026-12-19",
+    "evidence": [
+      {
+        "role": "readme",
+        "url": "https://github.com/ywjawmw/TCMBench/blob/main/README.md",
+        "blob_sha": "2d1a1ea2c6a0b7e6c2e991cf5c03ea86257bf3a4"
+      },
+      {
+        "role": "file",
+        "url": "https://github.com/ywjawmw/TCMBench/blob/main/pipline/choice_bench.py",
+        "blob_sha": "6959d97644d6ce4b65c52a3dc913b511a2ce8a43"
+      }
+    ]
+  },
+  {
+    "id": "arena",
+    "group": "infrastructure",
+    "name": "Med-Bench-Arena",
+    "access": "source",
+    "repository": "https://github.com/pariskang/Med-Bench-Arena",
+    "links": {},
+    "license": "MIT",
+    "zh": [
+      "统一接入模型与评测任务，含离线冒烟测试、方剂及辨证指标。",
+      "通用医学代理任务与中医专用指标分别报告。"
+    ],
+    "en": [
+      "Connects models to evaluation tasks. Includes an offline smoke test and TCM formula and syndrome metrics.",
+      "Separate general medical agent tasks from TCM-specific scores."
+    ],
+    "checked": "2026-12-19",
+    "evidence": [
+      {
+        "role": "readme",
+        "url": "https://github.com/pariskang/Med-Bench-Arena/blob/main/README.md",
+        "blob_sha": "571e497384ce4295a21dc9b91469fff5b67e3f14"
+      },
+      {
+        "role": "file",
+        "url": "https://github.com/pariskang/Med-Bench-Arena/blob/main/configs/example_smoke.yaml",
+        "blob_sha": "cb7e6c88d47a0c2d773ee93d3c4139170342ddd3"
+      },
+      {
+        "role": "file",
+        "url": "https://github.com/pariskang/Med-Bench-Arena/blob/main/medeval/__main__.py",
+        "blob_sha": "dbdd066172160ef2d47b29f0caa00e27c62ebc20"
+      },
+      {
+        "role": "license",
+        "url": "https://github.com/pariskang/Med-Bench-Arena/blob/main/LICENSE",
+        "blob_sha": "9b4d104b8bf9b6a368c1fbad75f07997afed2e28"
+      }
+    ]
+  },
+  {
+    "id": "zhongjing-bench",
+    "group": "infrastructure",
+    "name": "ZhongJing-TCM-Benchmark",
+    "access": "source",
+    "repository": "https://github.com/pariskang/ZhongJing-TCM-Benchmark",
+    "links": {},
+    "license": null,
+    "zh": [
+      "展示从文章筛选、主题建模到题目合成和质量过滤的流程。",
+      "需复核题目授权、去重和全量数据获取方式。"
+    ],
+    "en": [
+      "Shows article screening, topic modeling, item generation and quality filters.",
+      "Check item rights, deduplication and complete dataset access."
+    ],
+    "checked": "2026-12-19",
+    "evidence": [
+      {
+        "role": "readme",
+        "url": "https://github.com/pariskang/ZhongJing-TCM-Benchmark/blob/main/README.md",
+        "blob_sha": "b8d9f7bfdec0a47d30acc81112cf835191c59a88"
+      },
+      {
+        "role": "file",
+        "url": "https://github.com/pariskang/ZhongJing-TCM-Benchmark/blob/main/run.py",
+        "blob_sha": "7420ff0f951c4a57c9a6979460edd65cf072d404"
+      },
+      {
+        "role": "file",
+        "url": "https://github.com/pariskang/ZhongJing-TCM-Benchmark/blob/main/docs/PIPELINE.md",
+        "blob_sha": "a5532e7d03608d0b2586f810553b97d91e6349e4"
+      }
+    ]
+  },
+  {
+    "id": "lingdan",
+    "group": "infrastructure",
+    "name": "Lingdan-V2",
+    "access": "model",
+    "repository": "https://github.com/TCMAI-BJTU/Lingdan-V2",
+    "links": {
+      "preprint": "https://arxiv.org/abs/2610.14705",
+      "models": "https://huggingface.co/TCMLLM/Lingdan-14B-Base"
+    },
+    "license": "Apache-2.0",
+    "zh": [
+      "4B、8B 和 14B 规模的中医模型，适合固定底座比较检索及工具的增益。",
+      "链接指向 14B Base。请按具体权重核对许可与提示模板。"
+    ],
+    "en": [
+      "A 4B, 8B and 14B TCM model family for controlled retrieval and tool ablations.",
+      "The link points to 14B Base. Check each checkpoint’s terms and prompt template."
+    ],
+    "checked": "2026-12-19",
+    "evidence": [
+      {
+        "role": "readme",
+        "url": "https://github.com/TCMAI-BJTU/Lingdan-V2/blob/main/README.md",
+        "blob_sha": "b391004e620e48ca1d23ba17dd11efd432e3f173"
+      },
+      {
+        "role": "license",
+        "url": "https://github.com/TCMAI-BJTU/Lingdan-V2/blob/main/LICENSE",
+        "blob_sha": "ccd61dcfe3dbcdf77a72794d7794b1e112a39e0b"
+      }
+    ]
+  },
+  {
+    "id": "zhongjing",
+    "group": "infrastructure",
+    "name": "ZhongJingGPT",
+    "access": "model",
+    "repository": null,
+    "links": {
+      "paper": "https://doi.org/10.26599/TST.2025.9010046",
+      "models": "https://huggingface.co/CMLM/ZhongjingGPT1_13B"
+    },
+    "license": null,
+    "zh": [
+      "专家知识引导的中医语言模型，可作领域问答对照。",
+      "访问 13B 权重需接受模型卡条款，复现前请确认版本。"
+    ],
+    "en": [
+      "An expert-knowledge-guided model for domain QA comparisons.",
+      "The linked 13B checkpoint requires acceptance of access conditions. Match the paper version before reproducing."
+    ],
+    "checked": "2026-12-19",
+    "evidence": []
+  }
+]

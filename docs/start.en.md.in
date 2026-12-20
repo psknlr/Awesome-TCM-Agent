@@ -1,0 +1,17 @@
+## Start with a question
+
+| Goal | Start here | First comparison |
+| --- | --- | --- |
+| Check a classical quotation | {{taochronos|TaoChronos}} · {{opentcm}} · {{literature}} | Compare an exact quote with a paraphrase. Check the edition, chapter and changed characters. |
+| Decide when to ask a follow-up | {{evirar}} · {{atcmd|ATCMD-Bench}} | Hold patients and turn budgets fixed. Toggle inquiry cards and count additional key findings. |
+| Detect persistence after a failed decision | {{sea|TCM-SEA}} · {{robust}} | Track revisions after new findings. Keep variants of each case together. |
+| Audit an acupuncture review | {{mingtang|MingTang}} · {{screening}} | Split reports into claims. Measure reference recall and citation support separately. |
+| Check the evidence for a TCM research hypothesis | {{tcmscience}} · {{deeproot}} | Trace one inference to its entity mapping, source passage and data. Mark where assumptions enter. |
+| Inspect a replayable workflow | {{planner}} · {{arena}} | Examine mock execution and offline evaluation separately before testing a live model. |
+
+### How to read the list
+
+- **Project names** lead to a repository or primary source. **File** opens a sampled implementation, configuration, skill or dataset note.
+- **Code** indicates visible implementation files. Other labels distinguish partial releases, archives, samples and hosted services. Linked license names refer to a particular file or package declaration. An omitted license is unconfirmed here.
+- Each system, its paper and a bundled benchmark share one row. The first four sections list systems and workflows. The remaining sections list supporting resources. Order carries no performance claim.
+- For research, teaching and software evaluation. This is a review of public artifacts without uniform execution or clinical validation. Use synthetic or authorized de-identified examples.
