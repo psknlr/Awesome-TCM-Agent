@@ -33,7 +33,9 @@ LABEL = {
     "data": ("数据", "Data"), "site": ("官网", "Site"),
     "org": ("机构说明", "Institute"), "lab": ("工作台", "Studio"),
     "terms": ("语料来源", "Sources"), "models": ("权重", "Weights"),
-    "doi": ("DOI", "DOI"), "docs": ("文档", "Docs")
+    "doi": ("DOI", "DOI"), "docs": ("文档", "Docs"),
+    "retriever": ("检索器", "Retriever"), "rubric": ("量表", "Rubric"),
+    "baseline": ("回归结果", "Regression results"), "notice": ("使用说明", "Use terms")
 }
 PRIMARY = ["paper", "preprint", "data", "site", "models", "docs", "doi"]
 REQUIRED = {"id", "group", "name", "access", "repository", "links", "license",
@@ -146,7 +148,8 @@ def render(rows, lang, standalone=False):
         parts += [("[English](README.en.md) · [选型与评测](docs/guide.zh.md) · [JSON](data/resources.json) · [CSV](data/resources.csv) · [贡献指南](CONTRIBUTING.md)" if zh else
                    "[简体中文](README.md) · [Study guide in Chinese](docs/guide.zh.md) · [JSON](data/resources.json) · [CSV](data/resources.csv) · [Contribute](CONTRIBUTING.md)")]
     parts += [stats + "　·　" + meta]
-    toc = [link(n[i], "#" + key) for key, n in GROUPS.items()]
+    toc = [link("倪海厦专题" if zh else "Ni Haixia", "#nihaixia")]
+    toc.extend(link(n[i], "#" + key) for key, n in GROUPS.items())
     toc += [link("如何评估" if zh else "Evaluation", "#evaluation"),
             link("收录规则" if zh else "Curation", "#curation")]
     parts.append(" · ".join(toc))

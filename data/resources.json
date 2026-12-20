@@ -829,6 +829,47 @@
     ]
   },
   {
+    "id": "nihaisha-agent",
+    "group": "dialogue",
+    "name": "Fubro/NiHaisha-Agent",
+    "name_zh": "倪海厦问诊原型 · NiHaisha-Agent",
+    "access": "source",
+    "repository": "https://github.com/Fubro/NiHaisha-Agent",
+    "links": {},
+    "license": "MIT",
+    "zh": [
+      "以倪海厦《人纪》课程为参考，识别问诊意图，记录已询问的症状和缺失信息，支持按需搜索。",
+      "需配置模型服务。用合成病例检查追问，未核实临床有效性。"
+    ],
+    "en": [
+      "A Ren Ji–inspired prototype detects consultation intent, tracks reported and missing findings and can request a web search.",
+      "Requires a model endpoint. Use synthetic cases to study questioning. Clinical performance was not verified."
+    ],
+    "checked": "2026-12-20",
+    "evidence": [
+      {
+        "role": "readme",
+        "url": "https://github.com/Fubro/NiHaisha-Agent/blob/main/README.md",
+        "blob_sha": "99a7a6546bcf036c998d7d36dd416fb600611101"
+      },
+      {
+        "role": "file",
+        "url": "https://github.com/Fubro/NiHaisha-Agent/blob/main/agent.py",
+        "blob_sha": "27c1577ab88cf8e8d39f32f2dd71703bb54f9007"
+      },
+      {
+        "role": "file",
+        "url": "https://github.com/Fubro/NiHaisha-Agent/blob/main/system_prompt.md",
+        "blob_sha": "978d333d1a2d008ca41a74ca128c6063eb5bef85"
+      },
+      {
+        "role": "license",
+        "url": "https://github.com/Fubro/NiHaisha-Agent/blob/main/LICENSE",
+        "blob_sha": "6f6aff5f81f7b0e836c88743dac9bb56038c448f"
+      }
+    ]
+  },
+  {
     "id": "acuagent",
     "group": "specialty",
     "name": "AcuModel · AcuAgent",
@@ -1192,6 +1233,256 @@
     ]
   },
   {
+    "id": "nihaixia",
+    "group": "tools",
+    "name": "jangviktor-web/nihaixia",
+    "name_zh": "倪海厦经方 Skill · nihaixia",
+    "access": "skill",
+    "repository": "https://github.com/jangviktor-web/nihaixia",
+    "links": {
+      "retriever": "https://github.com/jangviktor-web/nihaixia/blob/main/scripts/nishi_retrieve.py"
+    },
+    "license": null,
+    "zh": [
+      "按方名、穴位或关键词检索讲义与医案，区分原文、方剂库摘要和模型归纳。",
+      "自动检索依赖 Python。README 标注木兰宽松许可证 2.0，未核实独立许可文本。"
+    ],
+    "en": [
+      "Retrieves Ni Haixia lecture notes and cases by formula, acupoint or keyword. Distinguishes quotations from summaries and model inferences.",
+      "Automated retrieval requires Python. The README names MulanPSL-2.0, but a separate license file was not verified."
+    ],
+    "checked": "2026-12-20",
+    "evidence": [
+      {
+        "role": "readme",
+        "url": "https://github.com/jangviktor-web/nihaixia/blob/main/README.md",
+        "blob_sha": "0b0f46a5c16f9c088bb0097553329c88eb25bcc6"
+      },
+      {
+        "role": "file",
+        "url": "https://github.com/jangviktor-web/nihaixia/blob/main/SKILL.md",
+        "blob_sha": "838970f32aaf03461425af3de113cb839789fb1d"
+      },
+      {
+        "role": "file",
+        "url": "https://github.com/jangviktor-web/nihaixia/blob/main/scripts/nishi_retrieve.py",
+        "blob_sha": "883a96eec28272e9fd3042d9bdb4d6a395ab06b7"
+      }
+    ]
+  },
+  {
+    "id": "nihaixia-app",
+    "group": "tools",
+    "name": "nihaixia-app",
+    "name_zh": "汉唐中医 · nihaixia-app",
+    "access": "source",
+    "repository": "https://github.com/jangviktor-web/nihaixia-app",
+    "links": {},
+    "license": "Apache-2.0",
+    "zh": [
+      "同一团队的 Flutter 学习应用。本地检索可回查《伤寒论》《金匮要略》讲义，模型问答可选。",
+      "启用 AI 问答后，提问和检索片段会发往所配置的模型服务。"
+    ],
+    "en": [
+      "A Flutter study app from the same maintainer. Local lecture search covers Shanghan Lun and Jingui Yaolüe, with optional model-assisted Q&A.",
+      "When enabled, model Q&A sends the question and retrieved passages to the configured endpoint."
+    ],
+    "checked": "2026-12-20",
+    "evidence": [
+      {
+        "role": "readme",
+        "url": "https://github.com/jangviktor-web/nihaixia-app/blob/main/README.md",
+        "blob_sha": "0414be50e50ab870926b9ed2d9c343784fa8203f"
+      },
+      {
+        "role": "file",
+        "url": "https://github.com/jangviktor-web/nihaixia-app/blob/main/lib/services/llm_service.dart",
+        "blob_sha": "689b98ba6e64bc9ed15be76a7c1620c05c4fadf9"
+      },
+      {
+        "role": "file",
+        "url": "https://github.com/jangviktor-web/nihaixia-app/blob/main/pubspec.yaml",
+        "blob_sha": "0096047e33b67b8974b06022a13aff902513814d"
+      },
+      {
+        "role": "license",
+        "url": "https://github.com/jangviktor-web/nihaixia-app/blob/main/LICENSE",
+        "blob_sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+      }
+    ]
+  },
+  {
+    "id": "nihaisha-course",
+    "group": "tools",
+    "name": "Ni Haisha course search",
+    "name_zh": "倪海厦课程检索 · nihaisha-nishi-tcm",
+    "access": "skill",
+    "repository": "https://github.com/JuneYaooo/nihaisha-nishi-tcm",
+    "links": {
+      "rubric": "https://github.com/JuneYaooo/nihaisha-nishi-tcm/blob/main/evals/answer_eval_rubric_v1.md",
+      "notice": "https://github.com/JuneYaooo/nihaisha-nishi-tcm/blob/main/docs/USE_AND_RISK_NOTICE.md"
+    },
+    "license": null,
+    "zh": [
+      "按课次、页码与板书截图索引核对出处，分列课堂内容和补充读物。附答案评测量表。",
+      "作者限定非商业学习与交流。主项目的 RAG 与知识图谱组合模式已暂停。"
+    ],
+    "en": [
+      "Traces course material by lesson, page or board image. Separates lecture evidence from supplementary reading and provides an evaluation rubric.",
+      "The author specifies noncommercial study and exchange. The combined RAG and graph mode in this skill is paused."
+    ],
+    "checked": "2026-12-20",
+    "evidence": [
+      {
+        "role": "readme",
+        "url": "https://github.com/JuneYaooo/nihaisha-nishi-tcm/blob/main/README.md",
+        "blob_sha": "bae91015618a378b4d37dedf03ebac3dcc566aaa"
+      },
+      {
+        "role": "file",
+        "url": "https://github.com/JuneYaooo/nihaisha-nishi-tcm/blob/main/SKILL.md",
+        "blob_sha": "2f575510bdf7afeb5a1ebe9e79812b96b039bedb"
+      },
+      {
+        "role": "file",
+        "url": "https://github.com/JuneYaooo/nihaisha-nishi-tcm/blob/main/evals/answer_eval_rubric_v1.md",
+        "blob_sha": "7ff35cbf70ffe17e0494ebd4a93f7ab7e0621092"
+      },
+      {
+        "role": "file",
+        "url": "https://github.com/JuneYaooo/nihaisha-nishi-tcm/blob/main/evals/README.md",
+        "blob_sha": "b5bc15fdf5a24ebdebe2b6c056f2ee63dbe5c37a"
+      },
+      {
+        "role": "file",
+        "url": "https://github.com/JuneYaooo/nihaisha-nishi-tcm/blob/main/docs/USE_AND_RISK_NOTICE.md",
+        "blob_sha": "4cacd0cc2e62f32d2111d99e05405577acfaa0b1"
+      }
+    ]
+  },
+  {
+    "id": "nihaisha-rag",
+    "group": "tools",
+    "name": "nihaisha-rag-prototype",
+    "name_zh": "倪海厦课程本地检索 · RAG 原型",
+    "access": "source",
+    "repository": "https://github.com/JuneYaooo/nihaisha-rag-prototype",
+    "links": {
+      "baseline": "https://github.com/JuneYaooo/nihaisha-rag-prototype/blob/main/evals/baseline_v1.json"
+    },
+    "license": null,
+    "zh": [
+      "独立检索原型，可比较全文检索与融合向量、图谱线索的混合检索，并回查 PDF 页码。",
+      "需 Git LFS。公开回归用例仅 7 条，无法据此判断总体准确率。"
+    ],
+    "en": [
+      "A separate prototype compares full-text lookup with hybrid retrieval using embeddings and graph links. Results point back to PDF pages.",
+      "Requires Git LFS. Seven regression cases are insufficient to estimate overall accuracy."
+    ],
+    "checked": "2026-12-20",
+    "evidence": [
+      {
+        "role": "readme",
+        "url": "https://github.com/JuneYaooo/nihaisha-rag-prototype/blob/main/README.md",
+        "blob_sha": "82a656ce328b432a91f35d0270c84ff03147302e"
+      },
+      {
+        "role": "file",
+        "url": "https://github.com/JuneYaooo/nihaisha-rag-prototype/blob/main/nihaisha_kg/cli.py",
+        "blob_sha": "66565c1c4fb31609438e20d8162165b8901e93e9"
+      },
+      {
+        "role": "file",
+        "url": "https://github.com/JuneYaooo/nihaisha-rag-prototype/blob/main/evals/baseline_v1.json",
+        "blob_sha": "71587899cb257495943d494b26b7fb95f329f54c"
+      },
+      {
+        "role": "file",
+        "url": "https://github.com/JuneYaooo/nihaisha-rag-prototype/blob/main/evals/golden_v1.jsonl",
+        "blob_sha": "618787fc92314af45490f3ddcd24343a84b22c6a"
+      }
+    ]
+  },
+  {
+    "id": "nihaixia-wiki",
+    "group": "tools",
+    "name": "nihaixia-tcm-wiki",
+    "name_zh": "倪海厦《人纪》知识库 · nihaixia-tcm-wiki",
+    "access": "skill",
+    "repository": "https://github.com/xiaojian94xiaojian/nihaixia-tcm-wiki",
+    "links": {},
+    "license": null,
+    "zh": [
+      "从概念页或专题索引导航至《人纪》课程资料，要求返回原始材料核对事实。",
+      "作者仅对 Wiki 整理层与智能体协议声明 MIT。课程资料权利另核。"
+    ],
+    "en": [
+      "Navigates Ren Ji topics and concept pages, then directs the agent back to the source text to check facts.",
+      "The README states MIT for the curated wiki and agent protocol only. Check course material rights separately."
+    ],
+    "checked": "2026-12-20",
+    "evidence": [
+      {
+        "role": "readme",
+        "url": "https://github.com/xiaojian94xiaojian/nihaixia-tcm-wiki/blob/master/README.md",
+        "blob_sha": "f613f493e9607f1eda909cb0e1252bcaeb3f6b0c"
+      },
+      {
+        "role": "file",
+        "url": "https://github.com/xiaojian94xiaojian/nihaixia-tcm-wiki/blob/master/SKILL.md",
+        "blob_sha": "1cdf2d758fbfa638a395b30fcc59c6dc88c863d3"
+      },
+      {
+        "role": "file",
+        "url": "https://github.com/xiaojian94xiaojian/nihaixia-tcm-wiki/blob/master/SCHEMA.md",
+        "blob_sha": "4b05f8b44b0e2e7757156e759e302f60b8d55991"
+      }
+    ]
+  },
+  {
+    "id": "nihaixia-graph",
+    "group": "tools",
+    "name": "Ni Haixia Knowledge Graph",
+    "name_zh": "倪海厦知识图谱 · 《人纪》部分",
+    "access": "data",
+    "repository": "https://github.com/zenoyang-ai/nihaixia-knowledge-graph",
+    "links": {
+      "notice": "https://github.com/zenoyang-ai/nihaixia-knowledge-graph/blob/main/knowledge/LICENSE.md"
+    },
+    "license": "MIT / CC BY-SA 4.0",
+    "zh": [
+      "用概念卡和双向链接追踪《人纪》知识点与课程章节。这里只索引中医药部分。",
+      "作者将代码、原创图谱和课程整理资料分开授权，课程整理资料限非商业学习。"
+    ],
+    "en": [
+      "Connects Ren Ji concepts and course chapters through linked notes. This entry covers the TCM material only.",
+      "Software uses MIT and original graph content uses CC BY-SA 4.0. The project limits course compilations to noncommercial study."
+    ],
+    "checked": "2026-12-20",
+    "evidence": [
+      {
+        "role": "readme",
+        "url": "https://github.com/zenoyang-ai/nihaixia-knowledge-graph/blob/main/README.md",
+        "blob_sha": "9ffe647afa7b8916b349574c0725a4d007497eb3"
+      },
+      {
+        "role": "file",
+        "url": "https://github.com/zenoyang-ai/nihaixia-knowledge-graph/blob/main/knowledge/01-%E7%9F%A5%E8%AF%86%E5%9B%BE%E8%B0%B1%E7%AC%94%E8%AE%B0/README.md",
+        "blob_sha": "5334b5fc807794dedfb28425f0dda99002b1f376"
+      },
+      {
+        "role": "file",
+        "url": "https://github.com/zenoyang-ai/nihaixia-knowledge-graph/blob/main/knowledge/LICENSE.md",
+        "blob_sha": "f1ed6296c20fcdb15fedf158ef2b50a746396738"
+      },
+      {
+        "role": "license",
+        "url": "https://github.com/zenoyang-ai/nihaixia-knowledge-graph/blob/main/LICENSE",
+        "blob_sha": "b637edd801f29449b35a6f5d6e20b2cc5fb09485"
+      }
+    ]
+  },
+  {
     "id": "jingfang-skill",
     "group": "tools",
     "name": "Jingfang Knowledge Agent",
@@ -1200,14 +1491,14 @@
     "links": {},
     "license": null,
     "zh": [
-      "将经方条文、讲义与医案分层检索，区分出处声明和原文核实。",
+      "分层检索经典条文、倪海厦讲义与分类医案，再用方剂库核对出处和反证。",
       "未随仓提供独立 SQLite 方剂库。"
     ],
     "en": [
-      "Searches classical formula passages, lectures and cases while distinguishing attributed sources from checked text.",
+      "Searches classical passages, Ni Haixia lecture notes and case records separately, then checks attribution and counterevidence against a formula database.",
       "The independent SQLite formula database is excluded."
     ],
-    "checked": "2026-12-19",
+    "checked": "2026-12-20",
     "evidence": [
       {
         "role": "readme",

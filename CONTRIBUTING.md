@@ -28,7 +28,7 @@ python3 scripts/build.py --check
 | name | 保留项目原名，同名项目加仓库所有者。Use the owner to disambiguate names. |
 | name_zh | 可选的中文展示名。Optional Chinese display name. |
 | repository | 公共 GitHub 仓库的 HTTPS 地址，没有则填 null。Public GitHub URL or null. |
-| links | 原始链接对象。可用 paper、preprint、data、site、terms、models、org、lab、doi、docs。Use direct primary sources. |
+| links | 原始链接对象。可用 paper、preprint、data、site、terms、models、org、lab、doi、docs、retriever、rubric、baseline、notice。Use direct primary sources. |
 | access | source、partial、archive、service、paper、preprint、docs、sample、data、gated、model、skill。This describes access, not scientific quality. |
 | license | 填已核实的许可名称或 null。提供对应文本链接，区分代码和数据。Confirmed scope only. |
 | zh / en | 两个字符串的数组，依次描述任务和局限。A pair of strings for purpose and limitations. |

@@ -6,9 +6,9 @@
 
 [English](README.en.md) · [选型与评测](docs/guide.zh.md) · [JSON](data/resources.json) · [CSV](data/resources.csv) · [贡献指南](CONTRIBUTING.md)
 
-**收录 56 项**　·　系统与工作流 32  /  组件 9  /  基准 11  /  评测工具与模型 4　·　最近核查 2026-12-19
+**收录 63 项**　·　系统与工作流 33  /  组件 15  /  基准 11  /  评测工具与模型 4　·　最近核查 2026-12-20
 
-[科研与证据综合](#research) · [古籍与医案](#classics) · [交互问诊与辨证](#dialogue) · [针灸与多模态](#specialty) · [检索工具与技能](#tools) · [评测基准](#benchmarks) · [评测工具与基础模型](#infrastructure) · [如何评估](#evaluation) · [收录规则](#curation)
+[倪海厦专题](#nihaixia) · [科研与证据综合](#research) · [古籍与医案](#classics) · [交互问诊与辨证](#dialogue) · [针灸与多模态](#specialty) · [检索工具与技能](#tools) · [评测基准](#benchmarks) · [评测工具与基础模型](#infrastructure) · [如何评估](#evaluation) · [收录规则](#curation)
 
 ## 从一个问题开始
 
@@ -27,6 +27,21 @@
 - **源码**表示能看到实现文件。**部分实现、存档、样例、在线服务**分别标明获取方式。仅有论文时直接链接论文。许可链接指向仓库文本或包声明，数据与权重另核。未列出表示本表未确认。
 - **每个项目只计一次**。同一系统的论文、实现与配套基准合并一行。前四节为系统与工作流，后三节为配套资源。顺序不代表性能。
 - **使用范围**为研究、教学与软件评估。条目来自公开资料核查，未统一安装复现或开展临床验证。示例请使用合成或获准使用的去标识数据。
+
+<a name="nihaixia"></a>
+
+## 倪海厦专题 · Ni Haixia
+
+围绕《人纪》课程和经方学习，按任务选择下列第三方项目。部分仓库使用 **Ni Haisha** 或 **Ni Shi** 拼写。以下条目已计入相应分类，收录不代表本人或相关机构背书。
+
+| 想查什么 | 推荐入口 | 如何核对 |
+| --- | --- | --- |
+| 倪海厦如何讲解一条经方条文 | [nihaixia Skill](https://github.com/jangviktor-web/nihaixia) · [汉唐中医 App](https://github.com/jangviktor-web/nihaixia-app) | 用同一条文检索，把经典原文、课堂讲解、模型归纳分开标注。 |
+| 一句话出自哪一课 | [课程与板书索引](https://github.com/JuneYaooo/nihaisha-nishi-tcm) · [本地检索原型](https://github.com/JuneYaooo/nihaisha-rag-prototype) | 先找课次和页码，再核对原段。补充读物中的话不能直接归到倪海厦名下。 |
+| 一个概念与哪些章节有关 | [《人纪》Wiki](https://github.com/xiaojian94xiaojian/nihaixia-tcm-wiki) · [知识图谱](https://github.com/zenoyang-ai/nihaixia-knowledge-graph) | 沿链接回到课程材料，区分课堂陈述和整理者添加的关联。 |
+| 如何研究追问和反证 | [问诊原型](https://github.com/Fubro/NiHaisha-Agent) · [经方知识库](https://github.com/liujunxibaba/tcm-jingfang-knowledge-agent) | 用合成案例分别测试“尚未问过”和“已经否认”，检查系统能否修正原判断。 |
+
+引用课程时请保留课次和原始出处。项目代码、整理笔记与课程原件的许可范围各异。
 
 <a name="research"></a>
 
@@ -75,6 +90,7 @@
 | **[djp0417/tcm-rag-agent](https://github.com/djp0417/tcm-rag-agent)** | 信息不足时先追问，再做文档重排和风险分级，另提供 MCP 接口。 | 源码 · [文件](https://github.com/djp0417/tcm-rag-agent/blob/main/app/safety/tiers.py) · [MIT](https://github.com/djp0417/tcm-rag-agent/blob/main/LICENSE)<br>外部模型与重排服务可能影响结果。 |
 | **[Frrrrrranz/TCM-Agent](https://github.com/Frrrrrranz/TCM-Agent)** | TypeScript 负责模型与工具的调用循环，Python MCP 服务提供医案与本草检索。 | 源码 · [文件](https://github.com/Frrrrrranz/TCM-Agent/blob/main/src/agent-loop.ts) · [MIT](https://github.com/Frrrrrranz/TCM-Agent/blob/main/LICENSE)<br>与 AITCM 的同名项目不同，语料授权须单独核查。 |
 | **[KM-Agent](https://github.com/wonyung-lee/km-agent)** | 传统东亚医学对照项目。用三种工具查 4,780 条元数据，比较开启和关闭工具的结果。 | 源码 · [论文](https://doi.org/10.3390/app16073377) · [文件](https://github.com/wonyung-lee/km-agent/blob/main/2_km_agent_core.py) · [CC BY 4.0](https://github.com/wonyung-lee/km-agent/blob/main/LICENSE)<br>包含中医评测，原始术语体系跨地区。 |
+| **[倪海厦问诊原型 · NiHaisha-Agent](https://github.com/Fubro/NiHaisha-Agent)** | 以倪海厦《人纪》课程为参考，识别问诊意图，记录已询问的症状和缺失信息，支持按需搜索。 | 源码 · [文件](https://github.com/Fubro/NiHaisha-Agent/blob/main/agent.py) · [MIT](https://github.com/Fubro/NiHaisha-Agent/blob/main/LICENSE)<br>需配置模型服务。用合成病例检查追问，未核实临床有效性。 |
 
 <a name="specialty"></a>
 
@@ -101,7 +117,13 @@
 | **[AcuKG · yimingli99](https://github.com/yimingli99/AcuKG-Knowledge-graph-for-medical-acupuncture)** | 将腧穴术语、解剖、本体、临床试验和文献相连，提供多语词表。 | 数据 · [文件](https://github.com/yimingli99/AcuKG-Knowledge-graph-for-medical-acupuncture/blob/main/local_acupoint_vocabulary.csv)<br>与 AcuAgent 文中的同名图谱是否同源尚未确认。 |
 | **[TaoTCM-Hermes-SkillBank](https://github.com/pariskang/TaoTCM-Hermes-SkillBank)** | 按古籍文体分流，把原文位置和哈希随标注保存，再生成可版本管理的技能包。 | 源码 · [文件](https://github.com/pariskang/TaoTCM-Hermes-SkillBank/blob/main/src/canon_tcm_hermes/cli.py)<br>离线模式使用启发式规则，需另评估语义标注。 |
 | **[erikgqp8645/tcm-agents](https://github.com/erikgqp8645/tcm-agents)** | 以《伤寒明理论》为例，按篇拆解并回溯仲景经文，定义角色间交换格式。 | 技能 · [文件](https://github.com/erikgqp8645/tcm-agents/blob/main/skills/tcm-text-analyzer/SKILL.md) · [MIT](https://github.com/erikgqp8645/tcm-agents/blob/main/LICENSE)<br>辨证、方剂和医案等角色仍以模板为主。 |
-| **[Jingfang Knowledge Agent](https://github.com/liujunxibaba/tcm-jingfang-knowledge-agent)** | 将经方条文、讲义与医案分层检索，区分出处声明和原文核实。 | 技能 · [文件](https://github.com/liujunxibaba/tcm-jingfang-knowledge-agent/blob/main/SKILL.md)<br>未随仓提供独立 SQLite 方剂库。 |
+| **[倪海厦经方 Skill · nihaixia](https://github.com/jangviktor-web/nihaixia)** | 按方名、穴位或关键词检索讲义与医案，区分原文、方剂库摘要和模型归纳。 | 技能 · [检索器](https://github.com/jangviktor-web/nihaixia/blob/main/scripts/nishi_retrieve.py) · [文件](https://github.com/jangviktor-web/nihaixia/blob/main/SKILL.md)<br>自动检索依赖 Python。README 标注木兰宽松许可证 2.0，未核实独立许可文本。 |
+| **[汉唐中医 · nihaixia-app](https://github.com/jangviktor-web/nihaixia-app)** | 同一团队的 Flutter 学习应用。本地检索可回查《伤寒论》《金匮要略》讲义，模型问答可选。 | 源码 · [文件](https://github.com/jangviktor-web/nihaixia-app/blob/main/lib/services/llm_service.dart) · [Apache-2.0](https://github.com/jangviktor-web/nihaixia-app/blob/main/LICENSE)<br>启用 AI 问答后，提问和检索片段会发往所配置的模型服务。 |
+| **[倪海厦课程检索 · nihaisha-nishi-tcm](https://github.com/JuneYaooo/nihaisha-nishi-tcm)** | 按课次、页码与板书截图索引核对出处，分列课堂内容和补充读物。附答案评测量表。 | 技能 · [量表](https://github.com/JuneYaooo/nihaisha-nishi-tcm/blob/main/evals/answer_eval_rubric_v1.md) · [使用说明](https://github.com/JuneYaooo/nihaisha-nishi-tcm/blob/main/docs/USE_AND_RISK_NOTICE.md) · [文件](https://github.com/JuneYaooo/nihaisha-nishi-tcm/blob/main/SKILL.md)<br>作者限定非商业学习与交流。主项目的 RAG 与知识图谱组合模式已暂停。 |
+| **[倪海厦课程本地检索 · RAG 原型](https://github.com/JuneYaooo/nihaisha-rag-prototype)** | 独立检索原型，可比较全文检索与融合向量、图谱线索的混合检索，并回查 PDF 页码。 | 源码 · [回归结果](https://github.com/JuneYaooo/nihaisha-rag-prototype/blob/main/evals/baseline_v1.json) · [文件](https://github.com/JuneYaooo/nihaisha-rag-prototype/blob/main/nihaisha_kg/cli.py)<br>需 Git LFS。公开回归用例仅 7 条，无法据此判断总体准确率。 |
+| **[倪海厦《人纪》知识库 · nihaixia-tcm-wiki](https://github.com/xiaojian94xiaojian/nihaixia-tcm-wiki)** | 从概念页或专题索引导航至《人纪》课程资料，要求返回原始材料核对事实。 | 技能 · [文件](https://github.com/xiaojian94xiaojian/nihaixia-tcm-wiki/blob/master/SKILL.md)<br>作者仅对 Wiki 整理层与智能体协议声明 MIT。课程资料权利另核。 |
+| **[倪海厦知识图谱 · 《人纪》部分](https://github.com/zenoyang-ai/nihaixia-knowledge-graph)** | 用概念卡和双向链接追踪《人纪》知识点与课程章节。这里只索引中医药部分。 | 数据 · [使用说明](https://github.com/zenoyang-ai/nihaixia-knowledge-graph/blob/main/knowledge/LICENSE.md) · [文件](https://github.com/zenoyang-ai/nihaixia-knowledge-graph/blob/main/knowledge/01-%E7%9F%A5%E8%AF%86%E5%9B%BE%E8%B0%B1%E7%AC%94%E8%AE%B0/README.md) · [MIT / CC BY-SA 4.0](https://github.com/zenoyang-ai/nihaixia-knowledge-graph/blob/main/LICENSE)<br>作者将代码、原创图谱和课程整理资料分开授权，课程整理资料限非商业学习。 |
+| **[Jingfang Knowledge Agent](https://github.com/liujunxibaba/tcm-jingfang-knowledge-agent)** | 分层检索经典条文、倪海厦讲义与分类医案，再用方剂库核对出处和反证。 | 技能 · [文件](https://github.com/liujunxibaba/tcm-jingfang-knowledge-agent/blob/main/SKILL.md)<br>未随仓提供独立 SQLite 方剂库。 |
 | **[Oh My TCM Powers](https://github.com/skyfiredao/oh-my-tcmpowers)** | 将不同学派的方药、脉象与腧穴规则拆成技能，由上层角色分派任务。 | 技能 · [文件](https://github.com/skyfiredao/oh-my-tcmpowers/blob/main/skills/omtp-core-yyd/SKILL.md) · [GPL-3.0](https://github.com/skyfiredao/oh-my-tcmpowers/blob/main/LICENSE)<br>多条规则得出相似答案仍需外部证据。 |
 
 <a name="benchmarks"></a>

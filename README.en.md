@@ -4,9 +4,9 @@ Find agents, components and benchmarks for Traditional Chinese Medicine (TCM) by
 
 [简体中文](README.md) · [Study guide in Chinese](docs/guide.zh.md) · [JSON](data/resources.json) · [CSV](data/resources.csv) · [Contribute](CONTRIBUTING.md)
 
-**56 entries**　·　32 systems and workflows  /  9 components  /  11 benchmarks  /  4 evaluation tools and models　·　Last checked 2026-12-19
+**63 entries**　·　33 systems and workflows  /  15 components  /  11 benchmarks  /  4 evaluation tools and models　·　Last checked 2026-12-20
 
-[Research and evidence synthesis](#research) · [Classical texts and historical cases](#classics) · [Interactive consultation and syndrome reasoning](#dialogue) · [Acupuncture and multimodal agents](#specialty) · [Retrieval, MCP and skills](#tools) · [Benchmarks](#benchmarks) · [Evaluation tools and base models](#infrastructure) · [Evaluation](#evaluation) · [Curation](#curation)
+[Ni Haixia](#nihaixia) · [Research and evidence synthesis](#research) · [Classical texts and historical cases](#classics) · [Interactive consultation and syndrome reasoning](#dialogue) · [Acupuncture and multimodal agents](#specialty) · [Retrieval, MCP and skills](#tools) · [Benchmarks](#benchmarks) · [Evaluation tools and base models](#infrastructure) · [Evaluation](#evaluation) · [Curation](#curation)
 
 ## Start with a question
 
@@ -25,6 +25,21 @@ Find agents, components and benchmarks for Traditional Chinese Medicine (TCM) by
 - **Code** indicates visible implementation files. Other labels distinguish partial releases, archives, samples and hosted services. Linked license names refer to a particular file or package declaration. An omitted license is unconfirmed here.
 - Each system, its paper and a bundled benchmark share one row. The first four sections list systems and workflows. The remaining sections list supporting resources. Order carries no performance claim.
 - For research, teaching and software evaluation. This is a review of public artifacts without uniform execution or clinical validation. Use synthetic or authorized de-identified examples.
+
+<a name="nihaixia"></a>
+
+## Ni Haixia · 倪海厦
+
+These third-party projects cover Ni Haixia’s Ren Ji lectures and classical formula studies. Some repositories use **Ni Haisha** or **Ni Shi**. The entries are counted once in their respective categories. Inclusion implies no personal or institutional endorsement.
+
+| Goal | Start here | What to check |
+| --- | --- | --- |
+| Compare an explanation with a classical passage | [nihaixia Skill](https://github.com/jangviktor-web/nihaixia) · [Hantang app](https://github.com/jangviktor-web/nihaixia-app) | Search for the same passage. Label the classical text, lecture commentary and model summary separately. |
+| Locate a quotation | [Lesson and board index](https://github.com/JuneYaooo/nihaisha-nishi-tcm) · [Local retrieval prototype](https://github.com/JuneYaooo/nihaisha-rag-prototype) | Verify the lesson, page and surrounding passage. Check whether the words come from a supplementary book. |
+| Trace a concept across chapters | [Ren Ji wiki](https://github.com/xiaojian94xiaojian/nihaixia-tcm-wiki) · [Knowledge graph](https://github.com/zenoyang-ai/nihaixia-knowledge-graph) | Follow the links back to course materials. Identify relationships added by editors. |
+| Test follow-up questions and counterevidence | [Consultation prototype](https://github.com/Fubro/NiHaisha-Agent) · [Jingfang knowledge base](https://github.com/liujunxibaba/tcm-jingfang-knowledge-agent) | Use synthetic cases to test unasked versus explicitly denied findings and track changes to the initial hypothesis. |
+
+Cite the original lesson and location. Check the terms for software, curated notes and course materials separately.
 
 <a name="research"></a>
 
@@ -73,6 +88,7 @@ Find agents, components and benchmarks for Traditional Chinese Medicine (TCM) by
 | **[djp0417/tcm-rag-agent](https://github.com/djp0417/tcm-rag-agent)** | Requests missing details before retrieval, reranking and rule-based review. Includes an MCP interface. | Code · [File](https://github.com/djp0417/tcm-rag-agent/blob/main/app/safety/tiers.py) · [MIT](https://github.com/djp0417/tcm-rag-agent/blob/main/LICENSE)<br>External model and reranker choices can change outcomes. |
 | **[Frrrrrranz/TCM-Agent](https://github.com/Frrrrrranz/TCM-Agent)** | A TypeScript loop calls Python MCP tools for case and herb retrieval. | Code · [File](https://github.com/Frrrrrranz/TCM-Agent/blob/main/src/agent-loop.ts) · [MIT](https://github.com/Frrrrrranz/TCM-Agent/blob/main/LICENSE)<br>Distinct from AITCM/TCM-Agent. Check corpus rights separately. |
 | **[KM-Agent](https://github.com/wonyung-lee/km-agent)** | An East Asian medicine comparison project with three tools over 4,780 records and a no-tool baseline. | Code · [Paper](https://doi.org/10.3390/app16073377) · [File](https://github.com/wonyung-lee/km-agent/blob/main/2_km_agent_core.py) · [CC BY 4.0](https://github.com/wonyung-lee/km-agent/blob/main/LICENSE)<br>Its TCM tests draw on terminology from several traditions. |
+| **[Fubro/NiHaisha-Agent](https://github.com/Fubro/NiHaisha-Agent)** | A Ren Ji–inspired prototype detects consultation intent, tracks reported and missing findings and can request a web search. | Code · [File](https://github.com/Fubro/NiHaisha-Agent/blob/main/agent.py) · [MIT](https://github.com/Fubro/NiHaisha-Agent/blob/main/LICENSE)<br>Requires a model endpoint. Use synthetic cases to study questioning. Clinical performance was not verified. |
 
 <a name="specialty"></a>
 
@@ -99,7 +115,13 @@ Find agents, components and benchmarks for Traditional Chinese Medicine (TCM) by
 | **[AcuKG · yimingli99](https://github.com/yimingli99/AcuKG-Knowledge-graph-for-medical-acupuncture)** | Connects acupuncture terminology to anatomical ontologies, clinical trials and literature. Includes a multilingual vocabulary. | Data · [File](https://github.com/yimingli99/AcuKG-Knowledge-graph-for-medical-acupuncture/blob/main/local_acupoint_vocabulary.csv)<br>Identity with AcuAgent’s similarly named graph is unconfirmed. |
 | **[TaoTCM-Hermes-SkillBank](https://github.com/pariskang/TaoTCM-Hermes-SkillBank)** | Routes passages by genre and records text offsets and hashes when building versioned skills. | Code · [File](https://github.com/pariskang/TaoTCM-Hermes-SkillBank/blob/main/src/canon_tcm_hermes/cli.py)<br>Offline mode uses heuristics. Evaluate semantic annotation separately. |
 | **[erikgqp8645/tcm-agents](https://github.com/erikgqp8645/tcm-agents)** | Links chapters of Shanghan Mingli Lun back to Zhang Zhongjing’s passages and defines role handoffs. | Skill · [File](https://github.com/erikgqp8645/tcm-agents/blob/main/skills/tcm-text-analyzer/SKILL.md) · [MIT](https://github.com/erikgqp8645/tcm-agents/blob/main/LICENSE)<br>Other roles are largely templates. |
-| **[Jingfang Knowledge Agent](https://github.com/liujunxibaba/tcm-jingfang-knowledge-agent)** | Searches classical formula passages, lectures and cases while distinguishing attributed sources from checked text. | Skill · [File](https://github.com/liujunxibaba/tcm-jingfang-knowledge-agent/blob/main/SKILL.md)<br>The independent SQLite formula database is excluded. |
+| **[jangviktor-web/nihaixia](https://github.com/jangviktor-web/nihaixia)** | Retrieves Ni Haixia lecture notes and cases by formula, acupoint or keyword. Distinguishes quotations from summaries and model inferences. | Skill · [Retriever](https://github.com/jangviktor-web/nihaixia/blob/main/scripts/nishi_retrieve.py) · [File](https://github.com/jangviktor-web/nihaixia/blob/main/SKILL.md)<br>Automated retrieval requires Python. The README names MulanPSL-2.0, but a separate license file was not verified. |
+| **[nihaixia-app](https://github.com/jangviktor-web/nihaixia-app)** | A Flutter study app from the same maintainer. Local lecture search covers Shanghan Lun and Jingui Yaolüe, with optional model-assisted Q&A. | Code · [File](https://github.com/jangviktor-web/nihaixia-app/blob/main/lib/services/llm_service.dart) · [Apache-2.0](https://github.com/jangviktor-web/nihaixia-app/blob/main/LICENSE)<br>When enabled, model Q&A sends the question and retrieved passages to the configured endpoint. |
+| **[Ni Haisha course search](https://github.com/JuneYaooo/nihaisha-nishi-tcm)** | Traces course material by lesson, page or board image. Separates lecture evidence from supplementary reading and provides an evaluation rubric. | Skill · [Rubric](https://github.com/JuneYaooo/nihaisha-nishi-tcm/blob/main/evals/answer_eval_rubric_v1.md) · [Use terms](https://github.com/JuneYaooo/nihaisha-nishi-tcm/blob/main/docs/USE_AND_RISK_NOTICE.md) · [File](https://github.com/JuneYaooo/nihaisha-nishi-tcm/blob/main/SKILL.md)<br>The author specifies noncommercial study and exchange. The combined RAG and graph mode in this skill is paused. |
+| **[nihaisha-rag-prototype](https://github.com/JuneYaooo/nihaisha-rag-prototype)** | A separate prototype compares full-text lookup with hybrid retrieval using embeddings and graph links. Results point back to PDF pages. | Code · [Regression results](https://github.com/JuneYaooo/nihaisha-rag-prototype/blob/main/evals/baseline_v1.json) · [File](https://github.com/JuneYaooo/nihaisha-rag-prototype/blob/main/nihaisha_kg/cli.py)<br>Requires Git LFS. Seven regression cases are insufficient to estimate overall accuracy. |
+| **[nihaixia-tcm-wiki](https://github.com/xiaojian94xiaojian/nihaixia-tcm-wiki)** | Navigates Ren Ji topics and concept pages, then directs the agent back to the source text to check facts. | Skill · [File](https://github.com/xiaojian94xiaojian/nihaixia-tcm-wiki/blob/master/SKILL.md)<br>The README states MIT for the curated wiki and agent protocol only. Check course material rights separately. |
+| **[Ni Haixia Knowledge Graph](https://github.com/zenoyang-ai/nihaixia-knowledge-graph)** | Connects Ren Ji concepts and course chapters through linked notes. This entry covers the TCM material only. | Data · [Use terms](https://github.com/zenoyang-ai/nihaixia-knowledge-graph/blob/main/knowledge/LICENSE.md) · [File](https://github.com/zenoyang-ai/nihaixia-knowledge-graph/blob/main/knowledge/01-%E7%9F%A5%E8%AF%86%E5%9B%BE%E8%B0%B1%E7%AC%94%E8%AE%B0/README.md) · [MIT / CC BY-SA 4.0](https://github.com/zenoyang-ai/nihaixia-knowledge-graph/blob/main/LICENSE)<br>Software uses MIT and original graph content uses CC BY-SA 4.0. The project limits course compilations to noncommercial study. |
+| **[Jingfang Knowledge Agent](https://github.com/liujunxibaba/tcm-jingfang-knowledge-agent)** | Searches classical passages, Ni Haixia lecture notes and case records separately, then checks attribution and counterevidence against a formula database. | Skill · [File](https://github.com/liujunxibaba/tcm-jingfang-knowledge-agent/blob/main/SKILL.md)<br>The independent SQLite formula database is excluded. |
 | **[Oh My TCM Powers](https://github.com/skyfiredao/oh-my-tcmpowers)** | Dispatches modular skills for classical frameworks, pulse concepts and acupoints. | Skill · [File](https://github.com/skyfiredao/oh-my-tcmpowers/blob/main/skills/omtp-core-yyd/SKILL.md) · [GPL-3.0](https://github.com/skyfiredao/oh-my-tcmpowers/blob/main/LICENSE)<br>Agreement across rules still needs independent evidence. |
 
 <a name="benchmarks"></a>

@@ -15,3 +15,18 @@
 - **Code** indicates visible implementation files. Other labels distinguish partial releases, archives, samples and hosted services. Linked license names refer to a particular file or package declaration. An omitted license is unconfirmed here.
 - Each system, its paper and a bundled benchmark share one row. The first four sections list systems and workflows. The remaining sections list supporting resources. Order carries no performance claim.
 - For research, teaching and software evaluation. This is a review of public artifacts without uniform execution or clinical validation. Use synthetic or authorized de-identified examples.
+
+<a name="nihaixia"></a>
+
+## Ni Haixia · 倪海厦
+
+These third-party projects cover Ni Haixia’s Ren Ji lectures and classical formula studies. Some repositories use **Ni Haisha** or **Ni Shi**. The entries are counted once in their respective categories. Inclusion implies no personal or institutional endorsement.
+
+| Goal | Start here | What to check |
+| --- | --- | --- |
+| Compare an explanation with a classical passage | {{nihaixia|nihaixia Skill}} · {{nihaixia-app|Hantang app}} | Search for the same passage. Label the classical text, lecture commentary and model summary separately. |
+| Locate a quotation | {{nihaisha-course|Lesson and board index}} · {{nihaisha-rag|Local retrieval prototype}} | Verify the lesson, page and surrounding passage. Check whether the words come from a supplementary book. |
+| Trace a concept across chapters | {{nihaixia-wiki|Ren Ji wiki}} · {{nihaixia-graph|Knowledge graph}} | Follow the links back to course materials. Identify relationships added by editors. |
+| Test follow-up questions and counterevidence | {{nihaisha-agent|Consultation prototype}} · {{jingfang-skill|Jingfang knowledge base}} | Use synthetic cases to test unasked versus explicitly denied findings and track changes to the initial hypothesis. |
+
+Cite the original lesson and location. Check the terms for software, curated notes and course materials separately.
